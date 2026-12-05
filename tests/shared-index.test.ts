@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {emptyIndex,readSharedIndex,nextProcessor,mergeProbe,sharedEntries,type ProbeRow} from '../src/lib/shared-index.ts';
+const hash='0x'+'a'.repeat(64),address='0x'+'b'.repeat(40),at='2026-12-05T00:00:00Z';
+const site:ProbeRow={processor:0,block:'100',blockHash:hash,status:'site',container:address};
+test('empty shared snapshot has no invented sites',()=>{assert.equal(sharedEntries(emptyIndex()).length,0);assert.equal(nextProcessor(emptyIndex()),0);});
+test('only observed sites become entries with snapshot block, not binding block',()=>{const s=mergeProbe(emptyIndex(),[site,{...site,processor:1,status:'no-html-observed'}],10,at);assert.equal(sharedEntries(s).length,1);assert.equal(sharedEntries(s)[0].coordinate,'1.2.0.tape');assert.equal(sharedEntries(s)[0].sharedObservedBlock,'100');assert.equal(sharedEntries(s)[0].discoveredBlock,undefined);assert.equal(nextProcessor(s),2);});
+test('a failed recheck cannot erase an earlier observation',()=>{const s=mergeProbe(emptyIndex(),[site],10,at);assert.equal(sharedEntries(mergeProbe(s,[{...site,block:'101',status:'unavailable'}],10,at)).length,1);});
+test('new successful negative observation removes earlier site, older observation cannot override',()=>{const s=mergeProbe(emptyIndex(),[site],10,at);assert.equal(sharedEntries(mergeProbe(s,[{...site,block:'99',status:'not-opened'}],10,at)).length,1);assert.equal(sharedEntries(mergeProbe(s,[{...site,block:'101',status:'not-opened'}],10,at)).length,0);});
+test('invalid snapshot rows and duplicate processors are rejected',()=>{const s=mergeProbe(emptyIndex(),[site],10,at);assert.throws(()=>readSharedIndex({...s,chainId:1}));assert.throws(()=>readSharedIndex({...s,rows:[site,site]}));assert.throws(()=>readSharedIndex({...s,rows:[{...site,container:'bad'}]}));});
+test('targeted scan does not pretend earlier processors were covered',()=>{const s=mergeProbe(emptyIndex(),[{...site,processor:339}],500,at);assert.equal(nextProcessor(s),0);assert.equal(s.rows.length,1);});

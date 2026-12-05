@@ -1,0 +1,11 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { parseSnapshot, compareSnapshots, type Snapshot } from '../src/lib/snapshots.ts';
+const hex=(n:number,c='a')=>'0x'+c.repeat(n*2);
+const base:Snapshot={schema:'tapeshelf.snapshot.v1',chainId:196,coordinate:'1.2.0.tape',blockNumber:'100',blockHash:hex(32),observedAt:'2026-12-05T12:00:00Z',processor:hex(20),holder:hex(20),container:hex(20),opened:true,bytecodeKeccak256:hex(32),balanceWei:'0',fileCount:'1',complete:true,files:[{path:'index.html',size:5,contentType:'text/html',sha256:hex(32)}]};
+const newer={...base,blockNumber:'101',blockHash:hex(32,'b')};
+test('unchanged observations compare without claiming changes',()=>{assert.equal(compareSnapshots(base,newer).hasChanges,false);});
+test('ownership, bytecode and file metadata changes detected',()=>{const d=compareSnapshots(base,{...newer,holder:hex(20,'b'),bytecodeKeccak256:hex(32,'b'),files:[{...base.files[0],sha256:hex(32,'b')}]});assert.equal(d.state.length,2);assert.equal(d.changed.length,1);assert.equal(d.hasChanges,true);});
+test('complete snapshots identify added and removed paths',()=>{const d=compareSnapshots(base,{...newer,files:[{...base.files[0],path:'new.html'}]});assert.deepEqual(d.added,['new.html']);assert.deepEqual(d.removed,['index.html']);});
+test('partial snapshots cannot claim additions or removals outside coverage',()=>{const d=compareSnapshots({...base,fileCount:'26',complete:false},{...newer,fileCount:'26',complete:false,files:[{...base.files[0],path:'new.html'}]});assert.equal(d.complete,false);assert.deepEqual(d.added,[]);assert.deepEqual(d.removed,[]);assert.deepEqual(d.unclassified,['new.html','index.html']);});
+test('invalid coverage, duplicate paths, wrong chain, older block and reorg refused',()=>{assert.throws(()=>parseSnapshot({...base,complete:false}));assert.throws(()=>parseSnapshot({...base,fileCount:'2',files:[...base.files,...base.files]}));assert.throws(()=>parseSnapshot({...base,chainId:1}));assert.throws(()=>compareSnapshots(newer,base));assert.throws(()=>compareSnapshots(base,{...base,blockHash:hex(32,'b')}));assert.throws(()=>compareSnapshots(base,{...newer,coordinate:'2.2.0.tape'}));});

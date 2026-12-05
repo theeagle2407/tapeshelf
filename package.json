@@ -1,0 +1,41 @@
+{
+  "name": "tapeshelf",
+  "version": "0.16.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "tsx --test tests/*.test.ts",
+    "check:chain": "tsx scripts/check-chain.ts",
+    "check:release": "node scripts/release-check.mjs",
+    "check:discovery": "tsx scripts/check-discovery.ts",
+    "index:directory": "tsx scripts/index-directory.ts",
+    "index:metadata": "tsx scripts/index-metadata.ts",
+    "test:metadata": "python3 -B -m unittest discover -s tests -p metadata_parser_test.py",
+    "index:refresh": "tsx scripts/refresh-index.ts",
+    "index:publish": "tsx scripts/publish-index.ts",
+    "index:sync": "npm run index:refresh && npm run index:metadata && tsx scripts/publish-index.ts --sync"
+  },
+  "dependencies": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "viem": "2.58.10",
+    "lucide-react": "0.468.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "tailwindcss": "4.3.5",
+    "@vitejs/plugin-react": "4.5.2",
+    "@types/react": "19.1.8",
+    "@types/react-dom": "19.1.6",
+    "@types/node": "22.15.30",
+    "typescript": "5.8.3",
+    "tsx": "4.19.4",
+    "vite": "6.4.6"
+  }
+}

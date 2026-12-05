@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env*
+!.env.example
+.DS_Store
+*.log
+*.zip
+
+# Interrupted shared snapshot writes
+src/lib/shared-index-data.ts.tmp
+
+src/lib/site-metadata-data.ts.tmp
+__pycache__/
+
+/directory/index.json.tmp

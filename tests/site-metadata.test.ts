@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {cleanMetadata,readMetadata,matchingMetadata,enrichShared,type SiteMetadata} from '../src/lib/site-metadata.ts';
+import type {ProbeRow} from '../src/lib/shared-index.ts';
+import type {Entry} from '../src/lib/catalog.ts';
+const m:SiteMetadata={processor:12,container:'0x'+'1'.repeat(40),block:'100',blockHash:'0x'+'2'.repeat(64),path:'index.html',sha256:'0x'+'3'.repeat(64),title:'Example',description:'A description'};
+const row:ProbeRow={processor:12,container:m.container,block:m.block,blockHash:m.blockHash,status:'site'};
+const entry:Entry={name:'1.2.12.tape',coordinate:'1.2.12.tape',pitch:'Candidate',category:'Other',address:m.container,sharedObservedBlock:'100'};
+test('metadata normalization strips bidi controls and bounds Unicode',()=>assert.equal(cleanMetadata(' a\u202e  b😀 ',4),'a b😀'));
+test('metadata rejects invalid evidence and duplicate rows',()=>{assert.throws(()=>readMetadata([m,m]));assert.throws(()=>readMetadata([{...m,sha256:'bad'}]));assert.throws(()=>readMetadata([{...m,title:'a\u202eb'}]));});
+test('only exact snapshot block hash and container allow metadata',()=>{assert.equal(matchingMetadata(row,[m]),m);assert.equal(matchingMetadata({...row,block:'101'},[m]),undefined);assert.equal(matchingMetadata({...row,container:'0x'+'4'.repeat(40)},[m]),undefined);assert.equal(matchingMetadata({...row,status:'not-opened'},[m]),undefined);});
+test('enrichment preserves coordinate and evidence without inventing category',()=>{const [e]=enrichShared([entry],[row],[m]);assert.equal(e.name,'Example');assert.equal(e.pitch,'A description');assert.equal(e.coordinate,entry.coordinate);assert.equal(e.category,'Other');assert.equal(e.metadataSource?.sha256,m.sha256);});
+test('no title and description preserve original listing',()=>assert.deepEqual(enrichShared([entry],[row],[{...m,title:'',description:''}]),[entry]));

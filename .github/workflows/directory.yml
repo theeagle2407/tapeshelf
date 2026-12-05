@@ -1,0 +1,34 @@
+name: Refresh shared directory
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17,47 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: tapeshelf-directory-main
+  cancel-in-progress: false
+jobs:
+  index:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm test && npm run test:metadata
+      - run: npm run index:sync
+      - name: Publish observed directory data
+        run: |
+          git config user.name 'tapeshelf-index[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- directory/index.json src/lib/shared-index-data.ts src/lib/site-metadata-data.ts
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh X Layer directory observations'
+          git push origin HEAD:main

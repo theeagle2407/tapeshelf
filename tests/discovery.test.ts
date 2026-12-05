@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {startDiscovery,addRange,canonicalName,readDiscovery,recordCandidate,dueCandidates,discoveredEntries,mergeDirectory,sortDirectory} from '../src/lib/discovery.ts';
+const address='0x'+'a'.repeat(40), hash='0x'+'b'.repeat(64);
+const log={domain:'9.2.8.tape',container:address,blockNumber:361n};
+const base=startDiscovery(1000n);
+const state=addRange(base,440n,hash,[log]);
+const result={coordinate:'9.2.8.tape',container:address,opened:true,bytecodeSize:173,blockNumber:'1001',paths:['index.html']};
+test('recent discovery starts with a bounded range and advances only after successful range result',()=>{assert.equal(base.next,'361');assert.equal(state.next,'441');assert.throws(()=>addRange(base,441n,hash,[]));assert.equal(base.candidates.length,0);});
+test('ignores foreign-chain, custom and malformed names and out-of-range events',()=>{assert.equal(canonicalName('1.3.0.tape'),undefined);assert.equal(canonicalName('foo.tape'),undefined);assert.equal(addRange(base,440n,hash,[{...log,domain:'1.3.0.tape'},{...log,blockNumber:900n},{...log,container:'no'}]).candidates.length,0);});
+test('deduplicates matching binding observations',()=>{const next=addRange(state,520n,hash,[{...log,blockNumber:450n}]);assert.equal(next.candidates.length,1);assert.equal(next.candidates[0].eventBlock,'361');});
+test('requires matching resolved container, opened code and HTML before listing',()=>{for(const patch of [{container:'0x'+'c'.repeat(40)},{opened:false},{bytecodeSize:0},{paths:['data.json']},{blockNumber:'360'}])assert.equal(discoveredEntries(recordCandidate(state,state.candidates[0],{...result,...patch},1)).length,0);assert.equal(discoveredEntries(recordCandidate(state,state.candidates[0],result,1)).length,1);});
+test('failed verification remains pending and is retried with a cooldown',()=>{const failed=recordCandidate(state,state.candidates[0],undefined,100);assert.equal(dueCandidates(failed,200).length,0);assert.equal(dueCandidates(failed,120100).length,1);});
+test('cache refuses malformed data and retains valid bounded observations',()=>{assert.deepEqual(readDiscovery(JSON.stringify(state)),state);assert.equal(readDiscovery(JSON.stringify({...state,chainId:1})),undefined);assert.equal(readDiscovery(JSON.stringify({...state,anchor:'fake'})),undefined);assert.equal(readDiscovery(JSON.stringify({...state,candidates:[...state.candidates,...state.candidates]})),undefined);});
+test('curated identity takes precedence over anonymous discovery; local records are separate',()=>{const found=discoveredEntries(recordCandidate(state,state.candidates[0],result,1));const known={...found[0],name:'Known app',discoveredBlock:undefined};assert.equal(mergeDirectory([known],found,[])[0].name,'Known app');assert.equal(mergeDirectory([known],found,[{...known,local:true}]).length,2);assert.equal(sortDirectory([known,found[0]],'recent',{})[0].discoveredBlock,'361');});
+test('conflicting names for different containers cannot erase a valid candidate',()=>{const conflict=addRange(state,520n,hash,[{...log,container:'0x'+'c'.repeat(40),blockNumber:450n}]);assert.equal(conflict.candidates.length,2);const verified=recordCandidate(conflict,state.candidates[0],result,2);assert.equal(discoveredEntries(verified).length,1);assert.ok(readDiscovery(JSON.stringify(verified)));});
