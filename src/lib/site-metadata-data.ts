@@ -459,5 +459,15 @@ export default [
     "sha256": "0x8b25cb0298faafcb064867a7620d941f1a86b6c94cdc8fc74ae94428d48a1320",
     "title": "QECCAK ($QKEC) · Quantum-Resistant Smart Accounts on Every E",
     "description": "QECCAK ($QKEC): Pure Keccak-256 post-quantum smart accounts deployable on today's EVM chains with no hard fork. 43,540 gas hand-written verifier bytec"
+  },
+  {
+    "processor": 489,
+    "container": "0xA3CDED1Bc0C225aaCe21842274eF0523D59E38dA",
+    "block": "77742055",
+    "blockHash": "0x9bbf5336e4c900b1b47357a7b64a21cc15737c5e41956db42ff72fe8e44ad4f8",
+    "path": "index.html",
+    "sha256": "0xf5f5a9a9e0b4bd10a47cd0693402d5b38d69fe96d7ab32cf113f3a7377782466",
+    "title": "LawChip 律芯 — the law, etched into a chip",
+    "description": ""
   }
 ];

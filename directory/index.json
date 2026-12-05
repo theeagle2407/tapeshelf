@@ -1,12 +1,12 @@
 {
   "version": 1,
   "chainId": 196,
-  "publishedAt": "2026-12-05T16:27:36.368Z",
+  "publishedAt": "2026-12-05T22:52:49.878Z",
   "snapshot": {
     "version": 1,
     "chainId": 196,
-    "updatedAt": "2026-12-05T16:26:55.245Z",
-    "processorCount": 489,
+    "updatedAt": "2026-12-05T22:51:36.408Z",
+    "processorCount": 490,
     "rows": [
       {
         "processor": 0,
@@ -875,68 +875,68 @@
       },
       {
         "processor": 144,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "77742055",
+        "blockHash": "0x9bbf5336e4c900b1b47357a7b64a21cc15737c5e41956db42ff72fe8e44ad4f8",
         "status": "not-opened"
       },
       {
         "processor": 145,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "77742055",
+        "blockHash": "0x9bbf5336e4c900b1b47357a7b64a21cc15737c5e41956db42ff72fe8e44ad4f8",
         "status": "not-opened"
       },
       {
         "processor": 146,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "77742055",
+        "blockHash": "0x9bbf5336e4c900b1b47357a7b64a21cc15737c5e41956db42ff72fe8e44ad4f8",
         "status": "not-opened"
       },
       {
         "processor": 147,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "77742055",
+        "blockHash": "0x9bbf5336e4c900b1b47357a7b64a21cc15737c5e41956db42ff72fe8e44ad4f8",
         "status": "not-opened"
       },
       {
         "processor": 148,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "77742055",
+        "blockHash": "0x9bbf5336e4c900b1b47357a7b64a21cc15737c5e41956db42ff72fe8e44ad4f8",
         "status": "not-opened"
       },
       {
         "processor": 149,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "77742055",
+        "blockHash": "0x9bbf5336e4c900b1b47357a7b64a21cc15737c5e41956db42ff72fe8e44ad4f8",
         "status": "not-opened"
       },
       {
         "processor": 150,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "77742055",
+        "blockHash": "0x9bbf5336e4c900b1b47357a7b64a21cc15737c5e41956db42ff72fe8e44ad4f8",
         "status": "not-opened"
       },
       {
         "processor": 151,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "77742055",
+        "blockHash": "0x9bbf5336e4c900b1b47357a7b64a21cc15737c5e41956db42ff72fe8e44ad4f8",
         "status": "not-opened"
       },
       {
         "processor": 152,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "77742055",
+        "blockHash": "0x9bbf5336e4c900b1b47357a7b64a21cc15737c5e41956db42ff72fe8e44ad4f8",
         "status": "not-opened"
       },
       {
         "processor": 153,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "77742055",
+        "blockHash": "0x9bbf5336e4c900b1b47357a7b64a21cc15737c5e41956db42ff72fe8e44ad4f8",
         "status": "not-opened"
       },
       {
         "processor": 154,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "77742055",
+        "blockHash": "0x9bbf5336e4c900b1b47357a7b64a21cc15737c5e41956db42ff72fe8e44ad4f8",
         "status": "not-opened"
       },
       {
@@ -3000,6 +3000,13 @@
         "block": "77718972",
         "blockHash": "0x3bce7e82e68d5a56a3f043465ba12cc1f6aad4eb0df57d25ea3713ac6fd000fe",
         "status": "not-opened"
+      },
+      {
+        "processor": 489,
+        "block": "77742055",
+        "blockHash": "0x9bbf5336e4c900b1b47357a7b64a21cc15737c5e41956db42ff72fe8e44ad4f8",
+        "status": "site",
+        "container": "0xA3CDED1Bc0C225aaCe21842274eF0523D59E38dA"
       }
     ]
   },
@@ -3463,16 +3470,26 @@
       "sha256": "0x8b25cb0298faafcb064867a7620d941f1a86b6c94cdc8fc74ae94428d48a1320",
       "title": "QECCAK ($QKEC) · Quantum-Resistant Smart Accounts on Every E",
       "description": "QECCAK ($QKEC): Pure Keccak-256 post-quantum smart accounts deployable on today's EVM chains with no hard fork. 43,540 gas hand-written verifier bytec"
+    },
+    {
+      "processor": 489,
+      "container": "0xA3CDED1Bc0C225aaCe21842274eF0523D59E38dA",
+      "block": "77742055",
+      "blockHash": "0x9bbf5336e4c900b1b47357a7b64a21cc15737c5e41956db42ff72fe8e44ad4f8",
+      "path": "index.html",
+      "sha256": "0xf5f5a9a9e0b4bd10a47cd0693402d5b38d69fe96d7ab32cf113f3a7377782466",
+      "title": "LawChip 律芯 — the law, etched into a chip",
+      "description": ""
     }
   ],
   "recent": {
     "version": 1,
     "chainId": 196,
     "start": "77716819",
-    "next": "77718995",
+    "next": "77724115",
     "candidates": [],
-    "anchor": "0x8e1dd118d59cb904d61546a4b8b37add441c163803a7c0a7a9ab40f92d886897"
+    "anchor": "0xb9895640a779e598d1c002629cffa735f756ca13d62f5f5d7aa22fe85db1d225"
   },
   "recentIssue": "",
-  "target": "77718994"
+  "target": "77742078"
 }
