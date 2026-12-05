@@ -453,8 +453,8 @@ export default [
   {
     "processor": 483,
     "container": "0xafe9820fB6A64fE699Bc18C6F668Fe214C574d79",
-    "block": "77717412",
-    "blockHash": "0x24e72ae9a3e8443cbd49746e611335b96aae6d33e7ce21dad8dbd386be96c41d",
+    "block": "77718972",
+    "blockHash": "0x3bce7e82e68d5a56a3f043465ba12cc1f6aad4eb0df57d25ea3713ac6fd000fe",
     "path": "index.html",
     "sha256": "0x8b25cb0298faafcb064867a7620d941f1a86b6c94cdc8fc74ae94428d48a1320",
     "title": "QECCAK ($QKEC) · Quantum-Resistant Smart Accounts on Every E",
