@@ -2,8 +2,8 @@
 export default {
   "version": 1,
   "chainId": 196,
-  "updatedAt": "2026-12-06T13:32:01.277Z",
-  "processorCount": 493,
+  "updatedAt": "2026-12-06T21:31:41.262Z",
+  "processorCount": 494,
   "rows": [
     {
       "processor": 0,
@@ -2081,70 +2081,70 @@ export default {
     },
     {
       "processor": 342,
-      "block": "77794875",
-      "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
+      "block": "77823658",
+      "blockHash": "0x3508503e0d14f45e84ab691ca286cac2d1e9453c53b567e5fe258b26f684e892",
       "status": "not-opened"
     },
     {
       "processor": 343,
-      "block": "77794875",
-      "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
+      "block": "77823658",
+      "blockHash": "0x3508503e0d14f45e84ab691ca286cac2d1e9453c53b567e5fe258b26f684e892",
       "status": "no-html-observed"
     },
     {
       "processor": 344,
-      "block": "77794875",
-      "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
+      "block": "77823658",
+      "blockHash": "0x3508503e0d14f45e84ab691ca286cac2d1e9453c53b567e5fe258b26f684e892",
       "status": "site",
       "container": "0xC17315DAcCfd657A249c2bC8BA6576BAfd06940e"
     },
     {
       "processor": 345,
-      "block": "77794875",
-      "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
+      "block": "77823658",
+      "blockHash": "0x3508503e0d14f45e84ab691ca286cac2d1e9453c53b567e5fe258b26f684e892",
       "status": "site",
       "container": "0x520D845d6210781eF1527BBB8E3fC8c962043550"
     },
     {
       "processor": 346,
-      "block": "77794875",
-      "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
+      "block": "77823658",
+      "blockHash": "0x3508503e0d14f45e84ab691ca286cac2d1e9453c53b567e5fe258b26f684e892",
       "status": "no-html-observed"
     },
     {
       "processor": 347,
-      "block": "77715674",
-      "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+      "block": "77823658",
+      "blockHash": "0x3508503e0d14f45e84ab691ca286cac2d1e9453c53b567e5fe258b26f684e892",
       "status": "not-opened"
     },
     {
       "processor": 348,
-      "block": "77715674",
-      "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+      "block": "77823658",
+      "blockHash": "0x3508503e0d14f45e84ab691ca286cac2d1e9453c53b567e5fe258b26f684e892",
       "status": "not-opened"
     },
     {
       "processor": 349,
-      "block": "77715674",
-      "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+      "block": "77823658",
+      "blockHash": "0x3508503e0d14f45e84ab691ca286cac2d1e9453c53b567e5fe258b26f684e892",
       "status": "not-opened"
     },
     {
       "processor": 350,
-      "block": "77715674",
-      "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+      "block": "77823658",
+      "blockHash": "0x3508503e0d14f45e84ab691ca286cac2d1e9453c53b567e5fe258b26f684e892",
       "status": "not-opened"
     },
     {
       "processor": 351,
-      "block": "77715674",
-      "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+      "block": "77823658",
+      "blockHash": "0x3508503e0d14f45e84ab691ca286cac2d1e9453c53b567e5fe258b26f684e892",
       "status": "not-opened"
     },
     {
       "processor": 352,
-      "block": "77715674",
-      "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+      "block": "77823658",
+      "blockHash": "0x3508503e0d14f45e84ab691ca286cac2d1e9453c53b567e5fe258b26f684e892",
       "status": "not-opened"
     },
     {
@@ -3021,6 +3021,12 @@ export default {
       "processor": 492,
       "block": "77794875",
       "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
+      "status": "not-opened"
+    },
+    {
+      "processor": 493,
+      "block": "77823658",
+      "blockHash": "0x3508503e0d14f45e84ab691ca286cac2d1e9453c53b567e5fe258b26f684e892",
       "status": "not-opened"
     }
   ]
