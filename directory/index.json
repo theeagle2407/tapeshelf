@@ -1,12 +1,12 @@
 {
   "version": 1,
   "chainId": 196,
-  "publishedAt": "2026-12-06T03:59:20.629Z",
+  "publishedAt": "2026-12-06T13:33:21.236Z",
   "snapshot": {
     "version": 1,
     "chainId": 196,
-    "updatedAt": "2026-12-06T03:58:29.200Z",
-    "processorCount": 492,
+    "updatedAt": "2026-12-06T13:32:01.277Z",
+    "processorCount": 493,
     "rows": [
       {
         "processor": 0,
@@ -2046,72 +2046,72 @@
       },
       {
         "processor": 336,
-        "block": "77715674",
-        "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+        "block": "77794875",
+        "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
         "status": "site",
         "container": "0xba1759236FD35761847f732C95C63F7195dDB329"
       },
       {
         "processor": 337,
-        "block": "77715674",
-        "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+        "block": "77794875",
+        "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
         "status": "not-opened"
       },
       {
         "processor": 338,
-        "block": "77715674",
-        "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+        "block": "77794875",
+        "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
         "status": "no-html-observed"
       },
       {
         "processor": 339,
-        "block": "77715674",
-        "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+        "block": "77794875",
+        "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
         "status": "site",
         "container": "0x3F79e17c3D0E4622F94595B50fC0D5f41DA1919B"
       },
       {
         "processor": 340,
-        "block": "77715674",
-        "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+        "block": "77794875",
+        "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
         "status": "not-opened"
       },
       {
         "processor": 341,
-        "block": "77715674",
-        "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+        "block": "77794875",
+        "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
         "status": "no-html-observed"
       },
       {
         "processor": 342,
-        "block": "77715674",
-        "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+        "block": "77794875",
+        "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
         "status": "not-opened"
       },
       {
         "processor": 343,
-        "block": "77715674",
-        "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+        "block": "77794875",
+        "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
         "status": "no-html-observed"
       },
       {
         "processor": 344,
-        "block": "77715674",
-        "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+        "block": "77794875",
+        "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
         "status": "site",
         "container": "0xC17315DAcCfd657A249c2bC8BA6576BAfd06940e"
       },
       {
         "processor": 345,
-        "block": "77715674",
-        "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+        "block": "77794875",
+        "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
         "status": "site",
         "container": "0x520D845d6210781eF1527BBB8E3fC8c962043550"
       },
       {
         "processor": 346,
-        "block": "77715674",
-        "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+        "block": "77794875",
+        "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
         "status": "no-html-observed"
       },
       {
@@ -3019,6 +3019,12 @@
         "block": "77760470",
         "blockHash": "0x8c0d72eba4fee24ec99a42f30e33c27d2774fa27959228d97eaa7004a7c873b7",
         "status": "not-opened"
+      },
+      {
+        "processor": 492,
+        "block": "77794875",
+        "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
+        "status": "not-opened"
       }
     ]
   },
@@ -3206,8 +3212,8 @@
     {
       "processor": 336,
       "container": "0xba1759236FD35761847f732C95C63F7195dDB329",
-      "block": "77715674",
-      "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+      "block": "77794875",
+      "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
       "path": "index.html",
       "sha256": "0xabfab1aafa011674e14f433b87d82640e2f2dc747578e8af55ce346bea1e5686",
       "title": "意识永生｜把重要的思想留在链上",
@@ -3216,8 +3222,8 @@
     {
       "processor": 344,
       "container": "0xC17315DAcCfd657A249c2bC8BA6576BAfd06940e",
-      "block": "77715674",
-      "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+      "block": "77794875",
+      "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
       "path": "index.html",
       "sha256": "0x758d3e839a784cdb4db6a74d9407b82ffe77c030965f582ff5fd4adf7f6d516f",
       "title": "TapePack · DeWEB 链上前端压缩",
@@ -3226,8 +3232,8 @@
     {
       "processor": 345,
       "container": "0x520D845d6210781eF1527BBB8E3fC8c962043550",
-      "block": "77715674",
-      "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+      "block": "77794875",
+      "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
       "path": "index.html",
       "sha256": "0xe09a3b1769f165c6b3adced26a0bee63dc6deec5c2c1c82d789c8f602ba9b425",
       "title": "TapeOut Copilot test",
@@ -3498,10 +3504,10 @@
     "version": 1,
     "chainId": 196,
     "start": "77716819",
-    "next": "77729235",
+    "next": "77734355",
     "candidates": [],
-    "anchor": "0xf8dc13e888295a360e8063cbaaaf64732bd26f7b6678b0525d1c0d64bee5a0d7"
+    "anchor": "0x2b4fad889627aff2a0b1034730257087ae907a958bc543d116d1d319d88dc740"
   },
   "recentIssue": "",
-  "target": "77760478"
+  "target": "77794908"
 }
