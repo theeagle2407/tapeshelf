@@ -8,7 +8,7 @@ TapeShelf helps people find DeWEB applications, understand the containers behind
 
 **Network:** X Layer mainnet · Chain ID `196` · TapeOut area `2`  
 **Release:** v0.16.0 with light and dark appearance  
-**Access:** Run locally at [http://127.0.0.1:5173/](http://127.0.0.1:5173/) using the instructions below. Public deployment is pending.  
+**Access:** https://tapeshelf.pages.dev  
 **Ecosystem:** [TapeOut TAP-10](https://github.com/TapeOutProtocol/TAPs/blob/main/TAPs/TAP-10.md) · [TapeKit](https://github.com/TapeOutProtocol/TapeKit) · [X Layer](https://web3.okx.com/xlayer/build-x-series)
 
 ![TapeShelf discovery interface with 65 listings](docs/evidence/directory.webp)
