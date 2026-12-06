@@ -338,7 +338,6 @@ npm run test:metadata
 npm run dev
 ```
 
-Open `http://127.0.0.1:5173/`. Stop with Ctrl+C.
 
 ### Mainnet and index operations
 
