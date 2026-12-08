@@ -2,7 +2,7 @@
 export default {
   "version": 1,
   "chainId": 196,
-  "updatedAt": "2026-12-08T03:13:12.441Z",
+  "updatedAt": "2026-12-08T14:31:17.758Z",
   "processorCount": 502,
   "rows": [
     {
@@ -284,74 +284,74 @@ export default {
     },
     {
       "processor": 46,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "77971239",
+      "blockHash": "0x6b38481eee18e62ba43fc45d678c7c1daa3b7b2451cee8d401ca89bdc87b7134",
       "status": "not-opened"
     },
     {
       "processor": 47,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "77971239",
+      "blockHash": "0x6b38481eee18e62ba43fc45d678c7c1daa3b7b2451cee8d401ca89bdc87b7134",
       "status": "not-opened"
     },
     {
       "processor": 48,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "77971239",
+      "blockHash": "0x6b38481eee18e62ba43fc45d678c7c1daa3b7b2451cee8d401ca89bdc87b7134",
       "status": "not-opened"
     },
     {
       "processor": 49,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "77971239",
+      "blockHash": "0x6b38481eee18e62ba43fc45d678c7c1daa3b7b2451cee8d401ca89bdc87b7134",
       "status": "not-opened"
     },
     {
       "processor": 50,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "77971239",
+      "blockHash": "0x6b38481eee18e62ba43fc45d678c7c1daa3b7b2451cee8d401ca89bdc87b7134",
       "status": "not-opened"
     },
     {
       "processor": 51,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "77971239",
+      "blockHash": "0x6b38481eee18e62ba43fc45d678c7c1daa3b7b2451cee8d401ca89bdc87b7134",
       "status": "not-opened"
     },
     {
       "processor": 52,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "77971239",
+      "blockHash": "0x6b38481eee18e62ba43fc45d678c7c1daa3b7b2451cee8d401ca89bdc87b7134",
       "status": "not-opened"
     },
     {
       "processor": 53,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "77971239",
+      "blockHash": "0x6b38481eee18e62ba43fc45d678c7c1daa3b7b2451cee8d401ca89bdc87b7134",
       "status": "not-opened"
     },
     {
       "processor": 54,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "77971239",
+      "blockHash": "0x6b38481eee18e62ba43fc45d678c7c1daa3b7b2451cee8d401ca89bdc87b7134",
       "status": "not-opened"
     },
     {
       "processor": 55,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "77971239",
+      "blockHash": "0x6b38481eee18e62ba43fc45d678c7c1daa3b7b2451cee8d401ca89bdc87b7134",
       "status": "not-opened"
     },
     {
       "processor": 56,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "77971239",
+      "blockHash": "0x6b38481eee18e62ba43fc45d678c7c1daa3b7b2451cee8d401ca89bdc87b7134",
       "status": "not-opened"
     },
     {
       "processor": 57,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "77971239",
+      "blockHash": "0x6b38481eee18e62ba43fc45d678c7c1daa3b7b2451cee8d401ca89bdc87b7134",
       "status": "not-opened"
     },
     {
