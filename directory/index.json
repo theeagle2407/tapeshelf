@@ -1,11 +1,11 @@
 {
   "version": 1,
   "chainId": 196,
-  "publishedAt": "2026-12-08T14:32:11.348Z",
+  "publishedAt": "2026-12-09T01:01:46.226Z",
   "snapshot": {
     "version": 1,
     "chainId": 196,
-    "updatedAt": "2026-12-08T14:31:17.758Z",
+    "updatedAt": "2026-12-09T01:00:40.504Z",
     "processorCount": 502,
     "rows": [
       {
@@ -1812,76 +1812,76 @@
       },
       {
         "processor": 298,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78008998",
+        "blockHash": "0xedfa7e33d8eefe279052a2cb3c18c70098d72264f0dcd3d4e1d1baa642095d42",
         "status": "not-opened"
       },
       {
         "processor": 299,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78008998",
+        "blockHash": "0xedfa7e33d8eefe279052a2cb3c18c70098d72264f0dcd3d4e1d1baa642095d42",
         "status": "not-opened"
       },
       {
         "processor": 300,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78008998",
+        "blockHash": "0xedfa7e33d8eefe279052a2cb3c18c70098d72264f0dcd3d4e1d1baa642095d42",
         "status": "site",
         "container": "0xd7E326a36CCBC24fdD8d8280d7f9f2fc3be47c02"
       },
       {
         "processor": 301,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78008998",
+        "blockHash": "0xedfa7e33d8eefe279052a2cb3c18c70098d72264f0dcd3d4e1d1baa642095d42",
         "status": "not-opened"
       },
       {
         "processor": 302,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78008998",
+        "blockHash": "0xedfa7e33d8eefe279052a2cb3c18c70098d72264f0dcd3d4e1d1baa642095d42",
         "status": "not-opened"
       },
       {
         "processor": 303,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78008998",
+        "blockHash": "0xedfa7e33d8eefe279052a2cb3c18c70098d72264f0dcd3d4e1d1baa642095d42",
         "status": "not-opened"
       },
       {
         "processor": 304,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78008998",
+        "blockHash": "0xedfa7e33d8eefe279052a2cb3c18c70098d72264f0dcd3d4e1d1baa642095d42",
         "status": "site",
         "container": "0xb7c4F5B699eF5E75c1d2E90C74f11bc48C55862c"
       },
       {
         "processor": 305,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78008998",
+        "blockHash": "0xedfa7e33d8eefe279052a2cb3c18c70098d72264f0dcd3d4e1d1baa642095d42",
         "status": "not-opened"
       },
       {
         "processor": 306,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78008998",
+        "blockHash": "0xedfa7e33d8eefe279052a2cb3c18c70098d72264f0dcd3d4e1d1baa642095d42",
         "status": "not-opened"
       },
       {
         "processor": 307,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78008998",
+        "blockHash": "0xedfa7e33d8eefe279052a2cb3c18c70098d72264f0dcd3d4e1d1baa642095d42",
         "status": "not-opened"
       },
       {
         "processor": 308,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78008998",
+        "blockHash": "0xedfa7e33d8eefe279052a2cb3c18c70098d72264f0dcd3d4e1d1baa642095d42",
         "status": "not-opened"
       },
       {
         "processor": 309,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78008998",
+        "blockHash": "0xedfa7e33d8eefe279052a2cb3c18c70098d72264f0dcd3d4e1d1baa642095d42",
         "status": "not-opened"
       },
       {
@@ -3207,8 +3207,8 @@
     {
       "processor": 300,
       "container": "0xd7E326a36CCBC24fdD8d8280d7f9f2fc3be47c02",
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "78008998",
+      "blockHash": "0xedfa7e33d8eefe279052a2cb3c18c70098d72264f0dcd3d4e1d1baa642095d42",
       "path": "index.html",
       "sha256": "0x84ca73074ecfd4af3b0d682c23213da6df17d464a0786a7f020090d71f9c8e16",
       "title": "余烬世界 | EMBERWORLD",
@@ -3217,8 +3217,8 @@
     {
       "processor": 304,
       "container": "0xb7c4F5B699eF5E75c1d2E90C74f11bc48C55862c",
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "78008998",
+      "blockHash": "0xedfa7e33d8eefe279052a2cb3c18c70098d72264f0dcd3d4e1d1baa642095d42",
       "path": "index.html",
       "sha256": "0x6d7270a19f4b7bb323aa9963798aadc06587a495144feae1f1decc7b3e03e8c8",
       "title": "Arcade Chips · 芯片街机",
@@ -3559,7 +3559,7 @@
     "version": 1,
     "chainId": 196,
     "start": "77716819",
-    "next": "77759955",
+    "next": "77765075",
     "candidates": [
       {
         "coordinate": "28.2.2.tape",
@@ -3586,8 +3586,8 @@
         "lastAttempt": 1796650332743
       }
     ],
-    "anchor": "0xfbd17cf1be8c221f318b36d24f5eb1070402fb96854a5170fd39ef7cee4da7f1"
+    "anchor": "0x56c1d26286ecfb29262b219234320b6a431bc02a7f476bdf0f78d7d33d9b6f80"
   },
   "recentIssue": "",
-  "target": "77971250"
+  "target": "78009021"
 }
