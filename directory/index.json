@@ -1,12 +1,12 @@
 {
   "version": 1,
   "chainId": 196,
-  "publishedAt": "2026-12-14T14:12:49.048Z",
+  "publishedAt": "2026-12-15T11:30:47.435Z",
   "snapshot": {
     "version": 1,
     "chainId": 196,
-    "updatedAt": "2026-12-14T14:11:24.103Z",
-    "processorCount": 502,
+    "updatedAt": "2026-12-15T11:29:24.199Z",
+    "processorCount": 503,
     "rows": [
       {
         "processor": 0,
@@ -2948,70 +2948,70 @@
       },
       {
         "processor": 480,
-        "block": "78488439",
-        "blockHash": "0xcedb68d23e3197b63f74dcca43895de1f499d89058418458b5c0281d7d8e893e",
+        "block": "78565120",
+        "blockHash": "0xe35ac33b67025e794f861aacac69fca4072d5c3b9e8281b93e68cdcf4a477ee2",
         "status": "not-opened"
       },
       {
         "processor": 481,
-        "block": "78488439",
-        "blockHash": "0xcedb68d23e3197b63f74dcca43895de1f499d89058418458b5c0281d7d8e893e",
+        "block": "78565120",
+        "blockHash": "0xe35ac33b67025e794f861aacac69fca4072d5c3b9e8281b93e68cdcf4a477ee2",
         "status": "not-opened"
       },
       {
         "processor": 482,
-        "block": "78488439",
-        "blockHash": "0xcedb68d23e3197b63f74dcca43895de1f499d89058418458b5c0281d7d8e893e",
+        "block": "78565120",
+        "blockHash": "0xe35ac33b67025e794f861aacac69fca4072d5c3b9e8281b93e68cdcf4a477ee2",
         "status": "not-opened"
       },
       {
         "processor": 483,
-        "block": "78488439",
-        "blockHash": "0xcedb68d23e3197b63f74dcca43895de1f499d89058418458b5c0281d7d8e893e",
+        "block": "78565120",
+        "blockHash": "0xe35ac33b67025e794f861aacac69fca4072d5c3b9e8281b93e68cdcf4a477ee2",
         "status": "site",
         "container": "0xafe9820fB6A64fE699Bc18C6F668Fe214C574d79"
       },
       {
         "processor": 484,
-        "block": "78488439",
-        "blockHash": "0xcedb68d23e3197b63f74dcca43895de1f499d89058418458b5c0281d7d8e893e",
+        "block": "78565120",
+        "blockHash": "0xe35ac33b67025e794f861aacac69fca4072d5c3b9e8281b93e68cdcf4a477ee2",
         "status": "not-opened"
       },
       {
         "processor": 485,
-        "block": "78488439",
-        "blockHash": "0xcedb68d23e3197b63f74dcca43895de1f499d89058418458b5c0281d7d8e893e",
+        "block": "78565120",
+        "blockHash": "0xe35ac33b67025e794f861aacac69fca4072d5c3b9e8281b93e68cdcf4a477ee2",
         "status": "not-opened"
       },
       {
         "processor": 486,
-        "block": "78488439",
-        "blockHash": "0xcedb68d23e3197b63f74dcca43895de1f499d89058418458b5c0281d7d8e893e",
+        "block": "78565120",
+        "blockHash": "0xe35ac33b67025e794f861aacac69fca4072d5c3b9e8281b93e68cdcf4a477ee2",
         "status": "not-opened"
       },
       {
         "processor": 487,
-        "block": "78488439",
-        "blockHash": "0xcedb68d23e3197b63f74dcca43895de1f499d89058418458b5c0281d7d8e893e",
+        "block": "78565120",
+        "blockHash": "0xe35ac33b67025e794f861aacac69fca4072d5c3b9e8281b93e68cdcf4a477ee2",
         "status": "not-opened"
       },
       {
         "processor": 488,
-        "block": "78488439",
-        "blockHash": "0xcedb68d23e3197b63f74dcca43895de1f499d89058418458b5c0281d7d8e893e",
+        "block": "78565120",
+        "blockHash": "0xe35ac33b67025e794f861aacac69fca4072d5c3b9e8281b93e68cdcf4a477ee2",
         "status": "not-opened"
       },
       {
         "processor": 489,
-        "block": "78488439",
-        "blockHash": "0xcedb68d23e3197b63f74dcca43895de1f499d89058418458b5c0281d7d8e893e",
+        "block": "78565120",
+        "blockHash": "0xe35ac33b67025e794f861aacac69fca4072d5c3b9e8281b93e68cdcf4a477ee2",
         "status": "site",
         "container": "0xA3CDED1Bc0C225aaCe21842274eF0523D59E38dA"
       },
       {
         "processor": 490,
-        "block": "77760470",
-        "blockHash": "0x8c0d72eba4fee24ec99a42f30e33c27d2774fa27959228d97eaa7004a7c873b7",
+        "block": "78565120",
+        "blockHash": "0xe35ac33b67025e794f861aacac69fca4072d5c3b9e8281b93e68cdcf4a477ee2",
         "status": "not-opened"
       },
       {
@@ -3080,6 +3080,12 @@
         "block": "77930552",
         "blockHash": "0x903200ad59f054ebd3cdf79ded6e7d049e6a405b17ee0e7775dcbe1355bf81ec",
         "status": "no-html-observed"
+      },
+      {
+        "processor": 502,
+        "block": "78565120",
+        "blockHash": "0xe35ac33b67025e794f861aacac69fca4072d5c3b9e8281b93e68cdcf4a477ee2",
+        "status": "not-opened"
       }
     ]
   },
@@ -3537,8 +3543,8 @@
     {
       "processor": 483,
       "container": "0xafe9820fB6A64fE699Bc18C6F668Fe214C574d79",
-      "block": "78488439",
-      "blockHash": "0xcedb68d23e3197b63f74dcca43895de1f499d89058418458b5c0281d7d8e893e",
+      "block": "78565120",
+      "blockHash": "0xe35ac33b67025e794f861aacac69fca4072d5c3b9e8281b93e68cdcf4a477ee2",
       "path": "index.html",
       "sha256": "0x8b25cb0298faafcb064867a7620d941f1a86b6c94cdc8fc74ae94428d48a1320",
       "title": "QECCAK ($QKEC) · Quantum-Resistant Smart Accounts on Every E",
@@ -3547,8 +3553,8 @@
     {
       "processor": 489,
       "container": "0xA3CDED1Bc0C225aaCe21842274eF0523D59E38dA",
-      "block": "78488439",
-      "blockHash": "0xcedb68d23e3197b63f74dcca43895de1f499d89058418458b5c0281d7d8e893e",
+      "block": "78565120",
+      "blockHash": "0xe35ac33b67025e794f861aacac69fca4072d5c3b9e8281b93e68cdcf4a477ee2",
       "path": "index.html",
       "sha256": "0x6a25d2883deea8a62e82239a0571c57e1b41456cd53ad46ca0b0a9fe83996180",
       "title": "LawChip 律芯 — the law, etched into a chip",
@@ -3559,7 +3565,7 @@
     "version": 1,
     "chainId": 196,
     "start": "77716819",
-    "next": "77811155",
+    "next": "77816275",
     "candidates": [
       {
         "coordinate": "28.2.2.tape",
@@ -3608,10 +3614,18 @@
         "state": "observed",
         "checkedBlock": "78379777",
         "lastAttempt": 1797148816227
+      },
+      {
+        "coordinate": "39.2.275.tape",
+        "container": "0x23cc77621E2F855DC8612e09FC6aAc2C12edC79A",
+        "eventBlock": "77816110",
+        "state": "observed",
+        "checkedBlock": "78565209",
+        "lastAttempt": 1797334247434
       }
     ],
-    "anchor": "0x59a119bcb70458b95d937a2295c3654f87843ac3915ebd086082acfb20290bc8"
+    "anchor": "0xa8d0019d9fb2262fd39036334ca53abd595bef666df0791f4b53fe8ce929f3b7"
   },
   "recentIssue": "",
-  "target": "78488475"
+  "target": "78565153"
 }
