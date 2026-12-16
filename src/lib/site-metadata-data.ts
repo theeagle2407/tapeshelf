@@ -393,8 +393,8 @@ export default [
   {
     "processor": 447,
     "container": "0x1CF3e8211f5E43b258e700C786fd880B625938e7",
-    "block": "78332863",
-    "blockHash": "0x6e5b023e05c4434a4c2743fe57a96c29c63117d862d333181878bd7359d4a539",
+    "block": "78667990",
+    "blockHash": "0xf1887d0961a9da5adf3a77d6128e769f5a61737427a6e7759441b4e2a7c6a3e9",
     "path": "index.html",
     "sha256": "0x38ff82b0213cb468973b309b9f90ba04c210331d9c811f044c0f0eade1c7ac27",
     "title": "Slowfront · Live payment",
@@ -403,8 +403,8 @@ export default [
   {
     "processor": 449,
     "container": "0xDa8E66FDaF3111FCe53E8cBe0F7224eE500bEC12",
-    "block": "78332863",
-    "blockHash": "0x6e5b023e05c4434a4c2743fe57a96c29c63117d862d333181878bd7359d4a539",
+    "block": "78667990",
+    "blockHash": "0xf1887d0961a9da5adf3a77d6128e769f5a61737427a6e7759441b4e2a7c6a3e9",
     "path": "index.html",
     "sha256": "0xb058bce81a576bc09e866cd9d4392c18bd0e9cb62ad9972e785f0f0709d42057",
     "title": "Gris · the availability layer for decentralized storage",
@@ -413,8 +413,8 @@ export default [
   {
     "processor": 452,
     "container": "0x0bE00F6E02bD5125fA3046C304a1a81CAFef96F0",
-    "block": "78106841",
-    "blockHash": "0xa9ea63d52dfa78d1b21ed8551ed5eec921271cb749f0a25b6568813698855503",
+    "block": "78667990",
+    "blockHash": "0xf1887d0961a9da5adf3a77d6128e769f5a61737427a6e7759441b4e2a7c6a3e9",
     "path": "index.html",
     "sha256": "0xc6e7d548af69cbaf8198fa05c13a348cf86d7e17a3d64120ea6b8efcd0e7fa08",
     "title": "Certified by Circuit · on-chain PPE compliance",
@@ -423,8 +423,8 @@ export default [
   {
     "processor": 453,
     "container": "0x6254579107847CEe95Bfb36c63ca2db3a09A1223",
-    "block": "78106841",
-    "blockHash": "0xa9ea63d52dfa78d1b21ed8551ed5eec921271cb749f0a25b6568813698855503",
+    "block": "78667990",
+    "blockHash": "0xf1887d0961a9da5adf3a77d6128e769f5a61737427a6e7759441b4e2a7c6a3e9",
     "path": "index.html",
     "sha256": "0x7ac78a6d255921f817bf7833cc82a3761b8ce19002fc24ec1f35f2c0bb92d305",
     "title": "ExitProof: don't buy what you can't sell",
