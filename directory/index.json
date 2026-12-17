@@ -1,11 +1,11 @@
 {
   "version": 1,
   "chainId": 196,
-  "publishedAt": "2026-12-17T10:07:41.229Z",
+  "publishedAt": "2026-12-17T16:38:18.470Z",
   "snapshot": {
     "version": 1,
     "chainId": 196,
-    "updatedAt": "2026-12-17T10:06:20.883Z",
+    "updatedAt": "2026-12-17T16:37:18.493Z",
     "processorCount": 503,
     "rows": [
       {
@@ -179,74 +179,74 @@
       },
       {
         "processor": 28,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78756399",
+        "blockHash": "0x3dd08747c083f8d1961f61dece8db51ef4f2e11a4c5dac6a3351dda492f30852",
         "status": "not-opened"
       },
       {
         "processor": 29,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78756399",
+        "blockHash": "0x3dd08747c083f8d1961f61dece8db51ef4f2e11a4c5dac6a3351dda492f30852",
         "status": "not-opened"
       },
       {
         "processor": 30,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78756399",
+        "blockHash": "0x3dd08747c083f8d1961f61dece8db51ef4f2e11a4c5dac6a3351dda492f30852",
         "status": "not-opened"
       },
       {
         "processor": 31,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78756399",
+        "blockHash": "0x3dd08747c083f8d1961f61dece8db51ef4f2e11a4c5dac6a3351dda492f30852",
         "status": "not-opened"
       },
       {
         "processor": 32,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78756399",
+        "blockHash": "0x3dd08747c083f8d1961f61dece8db51ef4f2e11a4c5dac6a3351dda492f30852",
         "status": "not-opened"
       },
       {
         "processor": 33,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78756399",
+        "blockHash": "0x3dd08747c083f8d1961f61dece8db51ef4f2e11a4c5dac6a3351dda492f30852",
         "status": "not-opened"
       },
       {
         "processor": 34,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78756399",
+        "blockHash": "0x3dd08747c083f8d1961f61dece8db51ef4f2e11a4c5dac6a3351dda492f30852",
         "status": "not-opened"
       },
       {
         "processor": 35,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78756399",
+        "blockHash": "0x3dd08747c083f8d1961f61dece8db51ef4f2e11a4c5dac6a3351dda492f30852",
         "status": "not-opened"
       },
       {
         "processor": 36,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78756399",
+        "blockHash": "0x3dd08747c083f8d1961f61dece8db51ef4f2e11a4c5dac6a3351dda492f30852",
         "status": "not-opened"
       },
       {
         "processor": 37,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78756399",
+        "blockHash": "0x3dd08747c083f8d1961f61dece8db51ef4f2e11a4c5dac6a3351dda492f30852",
         "status": "not-opened"
       },
       {
         "processor": 38,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78756399",
+        "blockHash": "0x3dd08747c083f8d1961f61dece8db51ef4f2e11a4c5dac6a3351dda492f30852",
         "status": "not-opened"
       },
       {
         "processor": 39,
-        "block": "77715799",
-        "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+        "block": "78756399",
+        "blockHash": "0x3dd08747c083f8d1961f61dece8db51ef4f2e11a4c5dac6a3351dda492f30852",
         "status": "not-opened"
       },
       {
@@ -3576,7 +3576,7 @@
     "version": 1,
     "chainId": 196,
     "start": "77716819",
-    "next": "77841875",
+    "next": "77846995",
     "candidates": [
       {
         "coordinate": "28.2.2.tape",
@@ -3649,10 +3649,18 @@
         "state": "observed",
         "checkedBlock": "78668093",
         "lastAttempt": 1797437131699
+      },
+      {
+        "coordinate": "26.2.180.tape",
+        "container": "0x34B1AC580586c43a0bcBE08e480e62d63b56a78b",
+        "eventBlock": "77846950",
+        "state": "observed",
+        "checkedBlock": "78756460",
+        "lastAttempt": 1797525498469
       }
     ],
-    "anchor": "0x7d632319c8bfaae1a762d7acf2a159195fd92384685acfca57f04ec1c687c273"
+    "anchor": "0x1b6273b381d365bb5d3e7ad881f7897f1f1251fdb5681d477723a602a8450b66"
   },
   "recentIssue": "",
-  "target": "78732968"
+  "target": "78756412"
 }
