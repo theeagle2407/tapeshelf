@@ -1,11 +1,11 @@
 {
   "version": 1,
   "chainId": 196,
-  "publishedAt": "2026-12-20T08:47:30.907Z",
+  "publishedAt": "2026-12-20T14:55:39.069Z",
   "snapshot": {
     "version": 1,
     "chainId": 196,
-    "updatedAt": "2026-12-20T08:46:32.711Z",
+    "updatedAt": "2026-12-20T14:54:37.511Z",
     "processorCount": 503,
     "rows": [
       {
@@ -1207,74 +1207,74 @@
       },
       {
         "processor": 199,
-        "block": "78933039",
-        "blockHash": "0x1267fef0ffd9fe672df6e913415ac436b7aff2424a7272479d1d1a7682aa83cb",
+        "block": "79009437",
+        "blockHash": "0x039e7a8799430422f359dba01f931148a536fb4c2d2672d701a2f274b2207f51",
         "status": "not-opened"
       },
       {
         "processor": 200,
-        "block": "78933039",
-        "blockHash": "0x1267fef0ffd9fe672df6e913415ac436b7aff2424a7272479d1d1a7682aa83cb",
+        "block": "79009437",
+        "blockHash": "0x039e7a8799430422f359dba01f931148a536fb4c2d2672d701a2f274b2207f51",
         "status": "not-opened"
       },
       {
         "processor": 201,
-        "block": "78933039",
-        "blockHash": "0x1267fef0ffd9fe672df6e913415ac436b7aff2424a7272479d1d1a7682aa83cb",
+        "block": "79009437",
+        "blockHash": "0x039e7a8799430422f359dba01f931148a536fb4c2d2672d701a2f274b2207f51",
         "status": "not-opened"
       },
       {
         "processor": 202,
-        "block": "78933039",
-        "blockHash": "0x1267fef0ffd9fe672df6e913415ac436b7aff2424a7272479d1d1a7682aa83cb",
+        "block": "79009437",
+        "blockHash": "0x039e7a8799430422f359dba01f931148a536fb4c2d2672d701a2f274b2207f51",
         "status": "not-opened"
       },
       {
         "processor": 203,
-        "block": "78933039",
-        "blockHash": "0x1267fef0ffd9fe672df6e913415ac436b7aff2424a7272479d1d1a7682aa83cb",
+        "block": "79009437",
+        "blockHash": "0x039e7a8799430422f359dba01f931148a536fb4c2d2672d701a2f274b2207f51",
         "status": "not-opened"
       },
       {
         "processor": 204,
-        "block": "78933039",
-        "blockHash": "0x1267fef0ffd9fe672df6e913415ac436b7aff2424a7272479d1d1a7682aa83cb",
+        "block": "79009437",
+        "blockHash": "0x039e7a8799430422f359dba01f931148a536fb4c2d2672d701a2f274b2207f51",
         "status": "not-opened"
       },
       {
         "processor": 205,
-        "block": "78933039",
-        "blockHash": "0x1267fef0ffd9fe672df6e913415ac436b7aff2424a7272479d1d1a7682aa83cb",
+        "block": "79009437",
+        "blockHash": "0x039e7a8799430422f359dba01f931148a536fb4c2d2672d701a2f274b2207f51",
         "status": "not-opened"
       },
       {
         "processor": 206,
-        "block": "78933039",
-        "blockHash": "0x1267fef0ffd9fe672df6e913415ac436b7aff2424a7272479d1d1a7682aa83cb",
+        "block": "79009437",
+        "blockHash": "0x039e7a8799430422f359dba01f931148a536fb4c2d2672d701a2f274b2207f51",
         "status": "not-opened"
       },
       {
         "processor": 207,
-        "block": "78933039",
-        "blockHash": "0x1267fef0ffd9fe672df6e913415ac436b7aff2424a7272479d1d1a7682aa83cb",
+        "block": "79009437",
+        "blockHash": "0x039e7a8799430422f359dba01f931148a536fb4c2d2672d701a2f274b2207f51",
         "status": "not-opened"
       },
       {
         "processor": 208,
-        "block": "78933039",
-        "blockHash": "0x1267fef0ffd9fe672df6e913415ac436b7aff2424a7272479d1d1a7682aa83cb",
+        "block": "79009437",
+        "blockHash": "0x039e7a8799430422f359dba01f931148a536fb4c2d2672d701a2f274b2207f51",
         "status": "not-opened"
       },
       {
         "processor": 209,
-        "block": "78933039",
-        "blockHash": "0x1267fef0ffd9fe672df6e913415ac436b7aff2424a7272479d1d1a7682aa83cb",
+        "block": "79009437",
+        "blockHash": "0x039e7a8799430422f359dba01f931148a536fb4c2d2672d701a2f274b2207f51",
         "status": "not-opened"
       },
       {
         "processor": 210,
-        "block": "78708378",
-        "blockHash": "0x20ca56cd20004488e28eabc827626a3d456843e1c8e1cd5e24f3b8d7f1cbd0f1",
+        "block": "79009437",
+        "blockHash": "0x039e7a8799430422f359dba01f931148a536fb4c2d2672d701a2f274b2207f51",
         "status": "site",
         "container": "0x2D7BF5956b0d8ba965026BAcAA92187E7d1C7756"
       },
@@ -3114,8 +3114,8 @@
     {
       "processor": 210,
       "container": "0x2D7BF5956b0d8ba965026BAcAA92187E7d1C7756",
-      "block": "78708378",
-      "blockHash": "0x20ca56cd20004488e28eabc827626a3d456843e1c8e1cd5e24f3b8d7f1cbd0f1",
+      "block": "79009437",
+      "blockHash": "0x039e7a8799430422f359dba01f931148a536fb4c2d2672d701a2f274b2207f51",
       "path": "index.html",
       "sha256": "0x49a8b3707a9926257cd5f93f9707e1e31b0aeef7ef8a8f1b90bba69443192837",
       "title": "BEMD · 快速容器钱包",
@@ -3576,7 +3576,7 @@
     "version": 1,
     "chainId": 196,
     "start": "77716819",
-    "next": "77918675",
+    "next": "77923795",
     "candidates": [
       {
         "coordinate": "28.2.2.tape",
@@ -3671,7 +3671,7 @@
         "container": "0xD3EA2fe1a657913438E01A4daB9F55Bb105bd662",
         "eventBlock": "77866082",
         "state": "pending",
-        "lastAttempt": 1797733603139
+        "lastAttempt": 1797778539069
       },
       {
         "coordinate": "43.2.272.tape",
@@ -3744,10 +3744,17 @@
         "state": "observed",
         "checkedBlock": "78987412",
         "lastAttempt": 1797756450907
+      },
+      {
+        "coordinate": "1.2.501.tape",
+        "container": "0xfa21c72057c2ad70C13483320a96EDB954487141",
+        "eventBlock": "77918694",
+        "state": "pending",
+        "lastAttempt": 1797778537234
       }
     ],
-    "anchor": "0x7fb25c130ae43dc490ca1f60614aef016dd22ff710f92c26ab1a546670ffde97"
+    "anchor": "0x5b24615518ea4bb8a304b6f405588804b0738292ac40147b92a8df759ef2033a"
   },
   "recentIssue": "",
-  "target": "78987365"
+  "target": "79009453"
 }
