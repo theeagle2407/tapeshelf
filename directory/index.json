@@ -1,11 +1,11 @@
 {
   "version": 1,
   "chainId": 196,
-  "publishedAt": "2026-12-19T23:36:21.817Z",
+  "publishedAt": "2026-12-20T02:26:43.140Z",
   "snapshot": {
     "version": 1,
     "chainId": 196,
-    "updatedAt": "2026-12-19T23:35:02.025Z",
+    "updatedAt": "2026-12-20T02:25:08.288Z",
     "processorCount": 503,
     "rows": [
       {
@@ -2461,80 +2461,80 @@
       },
       {
         "processor": 402,
-        "block": "77715960",
-        "blockHash": "0xc9230affdde262841bcb039bd54cd286b7fc9a910437b100644debf518739d29",
+        "block": "78964462",
+        "blockHash": "0x871fc7026846b97e27d6800f9f1f1e648eb028a436db732db61a4e7ead72c402",
         "status": "site",
         "container": "0xC82a0B8F383767009c9b5b2D52bC31f744437515"
       },
       {
         "processor": 403,
-        "block": "77715960",
-        "blockHash": "0xc9230affdde262841bcb039bd54cd286b7fc9a910437b100644debf518739d29",
+        "block": "78964462",
+        "blockHash": "0x871fc7026846b97e27d6800f9f1f1e648eb028a436db732db61a4e7ead72c402",
         "status": "site",
         "container": "0x6B6c7913d1820cf608581fDadAF0ab53BD3dC8C4"
       },
       {
         "processor": 404,
-        "block": "77715960",
-        "blockHash": "0xc9230affdde262841bcb039bd54cd286b7fc9a910437b100644debf518739d29",
+        "block": "78964462",
+        "blockHash": "0x871fc7026846b97e27d6800f9f1f1e648eb028a436db732db61a4e7ead72c402",
         "status": "not-opened"
       },
       {
         "processor": 405,
-        "block": "77715960",
-        "blockHash": "0xc9230affdde262841bcb039bd54cd286b7fc9a910437b100644debf518739d29",
+        "block": "78964462",
+        "blockHash": "0x871fc7026846b97e27d6800f9f1f1e648eb028a436db732db61a4e7ead72c402",
         "status": "site",
         "container": "0x72CdEa55bb67BeA6B169625419143e1242aB0D2D"
       },
       {
         "processor": 406,
-        "block": "77715960",
-        "blockHash": "0xc9230affdde262841bcb039bd54cd286b7fc9a910437b100644debf518739d29",
+        "block": "78964462",
+        "blockHash": "0x871fc7026846b97e27d6800f9f1f1e648eb028a436db732db61a4e7ead72c402",
         "status": "site",
         "container": "0xb43202318e21964262803433c95Cc15a22EAaBA0"
       },
       {
         "processor": 407,
-        "block": "77715960",
-        "blockHash": "0xc9230affdde262841bcb039bd54cd286b7fc9a910437b100644debf518739d29",
+        "block": "78964462",
+        "blockHash": "0x871fc7026846b97e27d6800f9f1f1e648eb028a436db732db61a4e7ead72c402",
         "status": "site",
         "container": "0xE2Bc3e51aFefcDa6271aDdd4f6af1d06018616Ad"
       },
       {
         "processor": 408,
-        "block": "77715960",
-        "blockHash": "0xc9230affdde262841bcb039bd54cd286b7fc9a910437b100644debf518739d29",
+        "block": "78964462",
+        "blockHash": "0x871fc7026846b97e27d6800f9f1f1e648eb028a436db732db61a4e7ead72c402",
         "status": "not-opened"
       },
       {
         "processor": 409,
-        "block": "77715960",
-        "blockHash": "0xc9230affdde262841bcb039bd54cd286b7fc9a910437b100644debf518739d29",
+        "block": "78964462",
+        "blockHash": "0x871fc7026846b97e27d6800f9f1f1e648eb028a436db732db61a4e7ead72c402",
         "status": "not-opened"
       },
       {
         "processor": 410,
-        "block": "77715960",
-        "blockHash": "0xc9230affdde262841bcb039bd54cd286b7fc9a910437b100644debf518739d29",
+        "block": "78964462",
+        "blockHash": "0x871fc7026846b97e27d6800f9f1f1e648eb028a436db732db61a4e7ead72c402",
         "status": "site",
         "container": "0xfC470Cee12c00a950021fddCdec3e3A11A4535F8"
       },
       {
         "processor": 411,
-        "block": "77715960",
-        "blockHash": "0xc9230affdde262841bcb039bd54cd286b7fc9a910437b100644debf518739d29",
+        "block": "78964462",
+        "blockHash": "0x871fc7026846b97e27d6800f9f1f1e648eb028a436db732db61a4e7ead72c402",
         "status": "not-opened"
       },
       {
         "processor": 412,
-        "block": "77715960",
-        "blockHash": "0xc9230affdde262841bcb039bd54cd286b7fc9a910437b100644debf518739d29",
+        "block": "78964462",
+        "blockHash": "0x871fc7026846b97e27d6800f9f1f1e648eb028a436db732db61a4e7ead72c402",
         "status": "not-opened"
       },
       {
         "processor": 413,
-        "block": "77715960",
-        "blockHash": "0xc9230affdde262841bcb039bd54cd286b7fc9a910437b100644debf518739d29",
+        "block": "78964462",
+        "blockHash": "0x871fc7026846b97e27d6800f9f1f1e648eb028a436db732db61a4e7ead72c402",
         "status": "site",
         "container": "0xa5bfe4319777DC89b922D14Eb6B37F6621Fd535c"
       },
@@ -3414,8 +3414,8 @@
     {
       "processor": 402,
       "container": "0xC82a0B8F383767009c9b5b2D52bC31f744437515",
-      "block": "77715960",
-      "blockHash": "0xc9230affdde262841bcb039bd54cd286b7fc9a910437b100644debf518739d29",
+      "block": "78964462",
+      "blockHash": "0x871fc7026846b97e27d6800f9f1f1e648eb028a436db732db61a4e7ead72c402",
       "path": "index.html",
       "sha256": "0x8e9ad8b8ee90b833a3768abc49ec8730f6e127f3ee2444ee5b1fad2a1e3bb4b1",
       "title": "IGNIX Test — X Layer 发射预检",
@@ -3424,8 +3424,8 @@
     {
       "processor": 403,
       "container": "0x6B6c7913d1820cf608581fDadAF0ab53BD3dC8C4",
-      "block": "77715960",
-      "blockHash": "0xc9230affdde262841bcb039bd54cd286b7fc9a910437b100644debf518739d29",
+      "block": "78964462",
+      "blockHash": "0x871fc7026846b97e27d6800f9f1f1e648eb028a436db732db61a4e7ead72c402",
       "path": "index.html",
       "sha256": "0xa3935951001e75e3eff942b5d6cf2474dc769c5c97600cfc0b939c71f01cd872",
       "title": "A股短线雷达 · 尾盘选股",
@@ -3434,8 +3434,8 @@
     {
       "processor": 406,
       "container": "0xb43202318e21964262803433c95Cc15a22EAaBA0",
-      "block": "77715960",
-      "blockHash": "0xc9230affdde262841bcb039bd54cd286b7fc9a910437b100644debf518739d29",
+      "block": "78964462",
+      "blockHash": "0x871fc7026846b97e27d6800f9f1f1e648eb028a436db732db61a4e7ead72c402",
       "path": "index.html",
       "sha256": "0x580a557cbedd388a8bff20e34fe522e98ba93766e0bed5878bc625bd2b6c485e",
       "title": "南天门 · 海南热带果园度假村",
@@ -3444,8 +3444,8 @@
     {
       "processor": 407,
       "container": "0xE2Bc3e51aFefcDa6271aDdd4f6af1d06018616Ad",
-      "block": "77715960",
-      "blockHash": "0xc9230affdde262841bcb039bd54cd286b7fc9a910437b100644debf518739d29",
+      "block": "78964462",
+      "blockHash": "0x871fc7026846b97e27d6800f9f1f1e648eb028a436db732db61a4e7ead72c402",
       "path": "index.html",
       "sha256": "0x815acaceabb6791417217e9065fad3893234a1c23d959d8afe050c97b4dea04c",
       "title": "K线猜涨跌 · 60 根日K盲猜",
@@ -3454,8 +3454,8 @@
     {
       "processor": 410,
       "container": "0xfC470Cee12c00a950021fddCdec3e3A11A4535F8",
-      "block": "77715960",
-      "blockHash": "0xc9230affdde262841bcb039bd54cd286b7fc9a910437b100644debf518739d29",
+      "block": "78964462",
+      "blockHash": "0x871fc7026846b97e27d6800f9f1f1e648eb028a436db732db61a4e7ead72c402",
       "path": "index.html",
       "sha256": "0x8e7ae71256d7438dae9ffacda224228090c4197b3a18b62a0f3ab07a3088270f",
       "title": "TapeReel",
@@ -3576,7 +3576,7 @@
     "version": 1,
     "chainId": 196,
     "start": "77716819",
-    "next": "77908435",
+    "next": "77913555",
     "candidates": [
       {
         "coordinate": "28.2.2.tape",
@@ -3671,7 +3671,7 @@
         "container": "0xD3EA2fe1a657913438E01A4daB9F55Bb105bd662",
         "eventBlock": "77866082",
         "state": "pending",
-        "lastAttempt": 1797712501632
+        "lastAttempt": 1797733603139
       },
       {
         "coordinate": "43.2.272.tape",
@@ -3730,8 +3730,8 @@
         "lastAttempt": 1797723381817
       }
     ],
-    "anchor": "0x8dd569a5ab1aec712a9c645621b24b9a1333303a963ad994fce86678d6b0e1ab"
+    "anchor": "0x69a058571fc73651c49c35b2f0e17486704e1ca77ccf779622dc99eb070c9d65"
   },
   "recentIssue": "",
-  "target": "78954287"
+  "target": "78964509"
 }
