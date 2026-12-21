@@ -1,11 +1,11 @@
 {
   "version": 1,
   "chainId": 196,
-  "publishedAt": "2026-12-21T02:10:31.932Z",
+  "publishedAt": "2026-12-21T08:58:55.123Z",
   "snapshot": {
     "version": 1,
     "chainId": 196,
-    "updatedAt": "2026-12-21T02:09:26.943Z",
+    "updatedAt": "2026-12-21T08:57:40.020Z",
     "processorCount": 504,
     "rows": [
       {
@@ -3023,75 +3023,76 @@
       },
       {
         "processor": 492,
-        "block": "77794875",
-        "blockHash": "0x41ecfc4d750736edf6b0160eb4c1626eb63f229f9b32038af6b435b7098ff0a1",
+        "block": "79074417",
+        "blockHash": "0xe91a5e481fe67ec8d8499a26309676d75be94ff6b8cde0e6f0e25973a3f71ee5",
         "status": "not-opened"
       },
       {
         "processor": 493,
-        "block": "77823658",
-        "blockHash": "0x3508503e0d14f45e84ab691ca286cac2d1e9453c53b567e5fe258b26f684e892",
+        "block": "79074417",
+        "blockHash": "0xe91a5e481fe67ec8d8499a26309676d75be94ff6b8cde0e6f0e25973a3f71ee5",
         "status": "not-opened"
       },
       {
         "processor": 494,
-        "block": "77843048",
-        "blockHash": "0x86acbe37b3ae9aed4007ce464ae2624c22d1ee6770d887b85989b742ef8794fc",
+        "block": "79074417",
+        "blockHash": "0xe91a5e481fe67ec8d8499a26309676d75be94ff6b8cde0e6f0e25973a3f71ee5",
         "status": "site",
         "container": "0xC3A96cdAc3DD79F8B7AC679A79FE5bA64e5D5a42"
       },
       {
         "processor": 495,
-        "block": "77881219",
-        "blockHash": "0xd752e732fad9a3f6856e9143de0b33182264e16521531dc90aa8fa2510fa29d2",
+        "block": "79074417",
+        "blockHash": "0xe91a5e481fe67ec8d8499a26309676d75be94ff6b8cde0e6f0e25973a3f71ee5",
         "status": "not-opened"
       },
       {
         "processor": 496,
-        "block": "77881219",
-        "blockHash": "0xd752e732fad9a3f6856e9143de0b33182264e16521531dc90aa8fa2510fa29d2",
+        "block": "79074417",
+        "blockHash": "0xe91a5e481fe67ec8d8499a26309676d75be94ff6b8cde0e6f0e25973a3f71ee5",
         "status": "not-opened"
       },
       {
         "processor": 497,
-        "block": "77881219",
-        "blockHash": "0xd752e732fad9a3f6856e9143de0b33182264e16521531dc90aa8fa2510fa29d2",
+        "block": "79074417",
+        "blockHash": "0xe91a5e481fe67ec8d8499a26309676d75be94ff6b8cde0e6f0e25973a3f71ee5",
         "status": "not-opened"
       },
       {
         "processor": 498,
-        "block": "77930552",
-        "blockHash": "0x903200ad59f054ebd3cdf79ded6e7d049e6a405b17ee0e7775dcbe1355bf81ec",
+        "block": "79074417",
+        "blockHash": "0xe91a5e481fe67ec8d8499a26309676d75be94ff6b8cde0e6f0e25973a3f71ee5",
         "status": "not-opened"
       },
       {
         "processor": 499,
-        "block": "77930552",
-        "blockHash": "0x903200ad59f054ebd3cdf79ded6e7d049e6a405b17ee0e7775dcbe1355bf81ec",
+        "block": "79074417",
+        "blockHash": "0xe91a5e481fe67ec8d8499a26309676d75be94ff6b8cde0e6f0e25973a3f71ee5",
         "status": "not-opened"
       },
       {
         "processor": 500,
-        "block": "77930552",
-        "blockHash": "0x903200ad59f054ebd3cdf79ded6e7d049e6a405b17ee0e7775dcbe1355bf81ec",
+        "block": "79074417",
+        "blockHash": "0xe91a5e481fe67ec8d8499a26309676d75be94ff6b8cde0e6f0e25973a3f71ee5",
         "status": "not-opened"
       },
       {
         "processor": 501,
-        "block": "77930552",
-        "blockHash": "0x903200ad59f054ebd3cdf79ded6e7d049e6a405b17ee0e7775dcbe1355bf81ec",
+        "block": "79074417",
+        "blockHash": "0xe91a5e481fe67ec8d8499a26309676d75be94ff6b8cde0e6f0e25973a3f71ee5",
         "status": "no-html-observed"
       },
       {
         "processor": 502,
-        "block": "78565120",
-        "blockHash": "0xe35ac33b67025e794f861aacac69fca4072d5c3b9e8281b93e68cdcf4a477ee2",
-        "status": "not-opened"
+        "block": "79074417",
+        "blockHash": "0xe91a5e481fe67ec8d8499a26309676d75be94ff6b8cde0e6f0e25973a3f71ee5",
+        "status": "site",
+        "container": "0x6Bb6A766A5908e7343Baf72259dfaBCD7317b3Ab"
       },
       {
         "processor": 503,
-        "block": "79038137",
-        "blockHash": "0xa39eafdb108f61a9a645c04dcbca762e6e72d31217d1754c9e741e9ef4527150",
+        "block": "79074417",
+        "blockHash": "0xe91a5e481fe67ec8d8499a26309676d75be94ff6b8cde0e6f0e25973a3f71ee5",
         "status": "not-opened"
       }
     ]
@@ -3576,13 +3577,23 @@
       "sha256": "0x6a25d2883deea8a62e82239a0571c57e1b41456cd53ad46ca0b0a9fe83996180",
       "title": "LawChip 律芯 — the law, etched into a chip",
       "description": ""
+    },
+    {
+      "processor": 502,
+      "container": "0x6Bb6A766A5908e7343Baf72259dfaBCD7317b3Ab",
+      "block": "79074417",
+      "blockHash": "0xe91a5e481fe67ec8d8499a26309676d75be94ff6b8cde0e6f0e25973a3f71ee5",
+      "path": "index.html",
+      "sha256": "0xecef1af0bb9f506daf2139d50b7aeb1e94c4efdcfb21ec66cee57cc109a3130c",
+      "title": "TapeSmart · 智慧存储 / 智慧 WiFi / 智慧算力",
+      "description": "超级WiFi本地NAS与TapeRelay异地加密备份双端管理Demo"
     }
   ],
   "recent": {
     "version": 1,
     "chainId": 196,
     "start": "77716819",
-    "next": "77939155",
+    "next": "77944275",
     "candidates": [
       {
         "coordinate": "28.2.2.tape",
@@ -3677,7 +3688,7 @@
         "container": "0xD3EA2fe1a657913438E01A4daB9F55Bb105bd662",
         "eventBlock": "77866082",
         "state": "pending",
-        "lastAttempt": 1797819031932
+        "lastAttempt": 1797843535123
       },
       {
         "coordinate": "43.2.272.tape",
@@ -3756,11 +3767,11 @@
         "container": "0xfa21c72057c2ad70C13483320a96EDB954487141",
         "eventBlock": "77918694",
         "state": "pending",
-        "lastAttempt": 1797819029861
+        "lastAttempt": 1797843532836
       }
     ],
-    "anchor": "0xb57f341e069fc98169959127bb9c6abee6f95e76ef3d7f36c259eff04f7bee9c"
+    "anchor": "0xc3b8f6ce9fce085bf13d7ea6d7b07f0f25a4f6e7723b50f9f5d003aa38e07024"
   },
   "recentIssue": "",
-  "target": "79049946"
+  "target": "79074440"
 }
