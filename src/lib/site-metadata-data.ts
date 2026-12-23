@@ -383,8 +383,8 @@ export default [
   {
     "processor": 441,
     "container": "0x996907b94e58d33C469Fc6ac572C0a212D06b507",
-    "block": "78332863",
-    "blockHash": "0x6e5b023e05c4434a4c2743fe57a96c29c63117d862d333181878bd7359d4a539",
+    "block": "79291818",
+    "blockHash": "0xeb4182cb04fa7dc58c5cd723d7ffe3b6718f45041bd448ce7009f261a2ec8c2f",
     "path": "index.html",
     "sha256": "0x9bba697babbe494d89cdccff549330325a4312ddbf0aa5cb321292b538cdc281",
     "title": "COIN-OP",
