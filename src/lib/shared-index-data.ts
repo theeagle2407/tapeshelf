@@ -2,8 +2,8 @@
 export default {
   "version": 1,
   "chainId": 196,
-  "updatedAt": "2026-12-25T01:53:15.091Z",
-  "processorCount": 506,
+  "updatedAt": "2026-12-25T09:02:51.580Z",
+  "processorCount": 507,
   "rows": [
     {
       "processor": 0,
@@ -1712,70 +1712,70 @@ export default {
     },
     {
       "processor": 282,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "79420328",
+      "blockHash": "0x0cfdd16ae1531594a198b0e9482652e24bf61e3ed5f476adb8f3ef4301da0f86",
       "status": "site",
       "container": "0xa8Edd3B032D33aA0657a3E151a7F8c3e5F71F6B9"
     },
     {
       "processor": 283,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "79420328",
+      "blockHash": "0x0cfdd16ae1531594a198b0e9482652e24bf61e3ed5f476adb8f3ef4301da0f86",
       "status": "site",
       "container": "0x911350102b2D81a1E8A816638D429a16b80B8Ee2"
     },
     {
       "processor": 284,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "79420328",
+      "blockHash": "0x0cfdd16ae1531594a198b0e9482652e24bf61e3ed5f476adb8f3ef4301da0f86",
       "status": "not-opened"
     },
     {
       "processor": 285,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "79420328",
+      "blockHash": "0x0cfdd16ae1531594a198b0e9482652e24bf61e3ed5f476adb8f3ef4301da0f86",
       "status": "not-opened"
     },
     {
       "processor": 286,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "79420328",
+      "blockHash": "0x0cfdd16ae1531594a198b0e9482652e24bf61e3ed5f476adb8f3ef4301da0f86",
       "status": "not-opened"
     },
     {
       "processor": 287,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "79420328",
+      "blockHash": "0x0cfdd16ae1531594a198b0e9482652e24bf61e3ed5f476adb8f3ef4301da0f86",
       "status": "not-opened"
     },
     {
       "processor": 288,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "79420328",
+      "blockHash": "0x0cfdd16ae1531594a198b0e9482652e24bf61e3ed5f476adb8f3ef4301da0f86",
       "status": "not-opened"
     },
     {
       "processor": 289,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "79420328",
+      "blockHash": "0x0cfdd16ae1531594a198b0e9482652e24bf61e3ed5f476adb8f3ef4301da0f86",
       "status": "no-html-observed"
     },
     {
       "processor": 290,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "79420328",
+      "blockHash": "0x0cfdd16ae1531594a198b0e9482652e24bf61e3ed5f476adb8f3ef4301da0f86",
       "status": "not-opened"
     },
     {
       "processor": 291,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "79420328",
+      "blockHash": "0x0cfdd16ae1531594a198b0e9482652e24bf61e3ed5f476adb8f3ef4301da0f86",
       "status": "not-opened"
     },
     {
       "processor": 292,
-      "block": "77715799",
-      "blockHash": "0x101284512e2041833d233090f7573354a15e36d4ff2d906e24f735c27e3491c7",
+      "block": "79420328",
+      "blockHash": "0x0cfdd16ae1531594a198b0e9482652e24bf61e3ed5f476adb8f3ef4301da0f86",
       "status": "not-opened"
     },
     {
@@ -3103,6 +3103,13 @@ export default {
       "block": "79271912",
       "blockHash": "0x755fa9eb7c442643ef229d79c31d5d9d319ed5cac7bd0a9522b639d7bcb089ad",
       "status": "no-html-observed"
+    },
+    {
+      "processor": 506,
+      "block": "79420328",
+      "blockHash": "0x0cfdd16ae1531594a198b0e9482652e24bf61e3ed5f476adb8f3ef4301da0f86",
+      "status": "site",
+      "container": "0x9E42Ae91bd7368554e069fB586387ffFafaF0eC5"
     }
   ]
 };
