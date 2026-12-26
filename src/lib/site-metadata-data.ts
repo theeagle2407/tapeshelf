@@ -233,8 +233,8 @@ export default [
   {
     "processor": 366,
     "container": "0x86c26D07701118940152A7a9E4E6CB95aA7Bf91b",
-    "block": "79205928",
-    "blockHash": "0xf6e81d7a66f7cda8bae66fa46af23527b5a87045fbb4c849fd90b648b1f95685",
+    "block": "79529299",
+    "blockHash": "0xf8d7626290ae7f5db409172df62caa46d7462ca22d4de1e3a7c25aa52ac0f305",
     "path": "index.html",
     "sha256": "0x43b8b05b50f0f5d7d86ad9468b0e8e1da8950cf6b1b308368211383071331028",
     "title": "加加乐 · BEM 池子每日轮盘抽奖",

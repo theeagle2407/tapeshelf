@@ -1,12 +1,12 @@
 {
   "version": 1,
   "chainId": 196,
-  "publishedAt": "2026-12-26T08:42:32.920Z",
+  "publishedAt": "2026-12-26T15:20:07.984Z",
   "snapshot": {
     "version": 1,
     "chainId": 196,
-    "updatedAt": "2026-12-26T08:41:18.617Z",
-    "processorCount": 508,
+    "updatedAt": "2026-12-26T15:19:01.771Z",
+    "processorCount": 509,
     "rows": [
       {
         "processor": 0,
@@ -2172,69 +2172,69 @@
       },
       {
         "processor": 356,
-        "block": "77715674",
-        "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+        "block": "79529299",
+        "blockHash": "0xf8d7626290ae7f5db409172df62caa46d7462ca22d4de1e3a7c25aa52ac0f305",
         "status": "not-opened"
       },
       {
         "processor": 357,
-        "block": "77715674",
-        "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+        "block": "79529299",
+        "blockHash": "0xf8d7626290ae7f5db409172df62caa46d7462ca22d4de1e3a7c25aa52ac0f305",
         "status": "site",
         "container": "0x8b7029faC6D49A5B6686Aa229F8Dd0B815F65687"
       },
       {
         "processor": 358,
-        "block": "77715674",
-        "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+        "block": "79529299",
+        "blockHash": "0xf8d7626290ae7f5db409172df62caa46d7462ca22d4de1e3a7c25aa52ac0f305",
         "status": "not-opened"
       },
       {
         "processor": 359,
-        "block": "77715674",
-        "blockHash": "0xba08a599e82fb00723e47612fd46fc4d6d5c43b398ee6a4dad6c001ce3355278",
+        "block": "79529299",
+        "blockHash": "0xf8d7626290ae7f5db409172df62caa46d7462ca22d4de1e3a7c25aa52ac0f305",
         "status": "not-opened"
       },
       {
         "processor": 360,
-        "block": "79205928",
-        "blockHash": "0xf6e81d7a66f7cda8bae66fa46af23527b5a87045fbb4c849fd90b648b1f95685",
+        "block": "79529299",
+        "blockHash": "0xf8d7626290ae7f5db409172df62caa46d7462ca22d4de1e3a7c25aa52ac0f305",
         "status": "not-opened"
       },
       {
         "processor": 361,
-        "block": "79205928",
-        "blockHash": "0xf6e81d7a66f7cda8bae66fa46af23527b5a87045fbb4c849fd90b648b1f95685",
+        "block": "79529299",
+        "blockHash": "0xf8d7626290ae7f5db409172df62caa46d7462ca22d4de1e3a7c25aa52ac0f305",
         "status": "not-opened"
       },
       {
         "processor": 362,
-        "block": "79205928",
-        "blockHash": "0xf6e81d7a66f7cda8bae66fa46af23527b5a87045fbb4c849fd90b648b1f95685",
+        "block": "79529299",
+        "blockHash": "0xf8d7626290ae7f5db409172df62caa46d7462ca22d4de1e3a7c25aa52ac0f305",
         "status": "not-opened"
       },
       {
         "processor": 363,
-        "block": "79205928",
-        "blockHash": "0xf6e81d7a66f7cda8bae66fa46af23527b5a87045fbb4c849fd90b648b1f95685",
+        "block": "79529299",
+        "blockHash": "0xf8d7626290ae7f5db409172df62caa46d7462ca22d4de1e3a7c25aa52ac0f305",
         "status": "not-opened"
       },
       {
         "processor": 364,
-        "block": "79205928",
-        "blockHash": "0xf6e81d7a66f7cda8bae66fa46af23527b5a87045fbb4c849fd90b648b1f95685",
+        "block": "79529299",
+        "blockHash": "0xf8d7626290ae7f5db409172df62caa46d7462ca22d4de1e3a7c25aa52ac0f305",
         "status": "not-opened"
       },
       {
         "processor": 365,
-        "block": "79205928",
-        "blockHash": "0xf6e81d7a66f7cda8bae66fa46af23527b5a87045fbb4c849fd90b648b1f95685",
+        "block": "79529299",
+        "blockHash": "0xf8d7626290ae7f5db409172df62caa46d7462ca22d4de1e3a7c25aa52ac0f305",
         "status": "not-opened"
       },
       {
         "processor": 366,
-        "block": "79205928",
-        "blockHash": "0xf6e81d7a66f7cda8bae66fa46af23527b5a87045fbb4c849fd90b648b1f95685",
+        "block": "79529299",
+        "blockHash": "0xf8d7626290ae7f5db409172df62caa46d7462ca22d4de1e3a7c25aa52ac0f305",
         "status": "site",
         "container": "0x86c26D07701118940152A7a9E4E6CB95aA7Bf91b"
       },
@@ -3119,6 +3119,12 @@
         "block": "79447602",
         "blockHash": "0x4bf01561e84570af5d8b2ff9b0d34c7585e1eb7ea81c6f898e33871fe51af501",
         "status": "no-html-observed"
+      },
+      {
+        "processor": 508,
+        "block": "79529299",
+        "blockHash": "0xf8d7626290ae7f5db409172df62caa46d7462ca22d4de1e3a7c25aa52ac0f305",
+        "status": "no-html-observed"
       }
     ]
   },
@@ -3356,8 +3362,8 @@
     {
       "processor": 366,
       "container": "0x86c26D07701118940152A7a9E4E6CB95aA7Bf91b",
-      "block": "79205928",
-      "blockHash": "0xf6e81d7a66f7cda8bae66fa46af23527b5a87045fbb4c849fd90b648b1f95685",
+      "block": "79529299",
+      "blockHash": "0xf8d7626290ae7f5db409172df62caa46d7462ca22d4de1e3a7c25aa52ac0f305",
       "path": "index.html",
       "sha256": "0x43b8b05b50f0f5d7d86ad9468b0e8e1da8950cf6b1b308368211383071331028",
       "title": "加加乐 · BEM 池子每日轮盘抽奖",
@@ -3628,7 +3634,7 @@
     "version": 1,
     "chainId": 196,
     "start": "77716819",
-    "next": "78041555",
+    "next": "78046675",
     "candidates": [
       {
         "coordinate": "28.2.2.tape",
@@ -3723,7 +3729,7 @@
         "container": "0xD3EA2fe1a657913438E01A4daB9F55Bb105bd662",
         "eventBlock": "77866082",
         "state": "pending",
-        "lastAttempt": 1798274550648
+        "lastAttempt": 1798298405826
       },
       {
         "coordinate": "43.2.272.tape",
@@ -3802,7 +3808,7 @@
         "container": "0xfa21c72057c2ad70C13483320a96EDB954487141",
         "eventBlock": "77918694",
         "state": "pending",
-        "lastAttempt": 1798274552920
+        "lastAttempt": 1798298407983
       },
       {
         "coordinate": "322.2.265.tape",
@@ -3813,8 +3819,8 @@
         "lastAttempt": 1798234790022
       }
     ],
-    "anchor": "0x9e32c7c8bc27668be043079179a569e62a3a5718f5c54915d0b3df3e846ba7b4"
+    "anchor": "0xc48950862b7cddf99e0dea9542da7e72965e70a7280c64d35f4be21f2c43a599"
   },
   "recentIssue": "",
-  "target": "79505459"
+  "target": "79529318"
 }
