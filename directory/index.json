@@ -1,11 +1,11 @@
 {
   "version": 1,
   "chainId": 196,
-  "publishedAt": "2026-12-27T21:04:42.399Z",
+  "publishedAt": "2026-12-28T01:09:33.177Z",
   "snapshot": {
     "version": 1,
     "chainId": 196,
-    "updatedAt": "2026-12-27T21:03:27.077Z",
+    "updatedAt": "2026-12-28T01:08:07.464Z",
     "processorCount": 510,
     "rows": [
       {
@@ -2346,76 +2346,76 @@
       },
       {
         "processor": 384,
-        "block": "79133821",
-        "blockHash": "0x991d1c17fd3de1411eab17961cc2590f0d84c58cd2d5422577b277cdceff9963",
+        "block": "79651044",
+        "blockHash": "0xf457d543b0a86010f43154f705518997cd5a797891b4e3f89e4f561aa6931575",
         "status": "not-opened"
       },
       {
         "processor": 385,
-        "block": "79133821",
-        "blockHash": "0x991d1c17fd3de1411eab17961cc2590f0d84c58cd2d5422577b277cdceff9963",
+        "block": "79651044",
+        "blockHash": "0xf457d543b0a86010f43154f705518997cd5a797891b4e3f89e4f561aa6931575",
         "status": "not-opened"
       },
       {
         "processor": 386,
-        "block": "79133821",
-        "blockHash": "0x991d1c17fd3de1411eab17961cc2590f0d84c58cd2d5422577b277cdceff9963",
+        "block": "79651044",
+        "blockHash": "0xf457d543b0a86010f43154f705518997cd5a797891b4e3f89e4f561aa6931575",
         "status": "not-opened"
       },
       {
         "processor": 387,
-        "block": "79133821",
-        "blockHash": "0x991d1c17fd3de1411eab17961cc2590f0d84c58cd2d5422577b277cdceff9963",
+        "block": "79651044",
+        "blockHash": "0xf457d543b0a86010f43154f705518997cd5a797891b4e3f89e4f561aa6931575",
         "status": "site",
         "container": "0x1b07EA43D65FF914D33106325c4aa4CB704Ca7D4"
       },
       {
         "processor": 388,
-        "block": "79133821",
-        "blockHash": "0x991d1c17fd3de1411eab17961cc2590f0d84c58cd2d5422577b277cdceff9963",
+        "block": "79651044",
+        "blockHash": "0xf457d543b0a86010f43154f705518997cd5a797891b4e3f89e4f561aa6931575",
         "status": "not-opened"
       },
       {
         "processor": 389,
-        "block": "79133821",
-        "blockHash": "0x991d1c17fd3de1411eab17961cc2590f0d84c58cd2d5422577b277cdceff9963",
+        "block": "79651044",
+        "blockHash": "0xf457d543b0a86010f43154f705518997cd5a797891b4e3f89e4f561aa6931575",
         "status": "no-html-observed"
       },
       {
         "processor": 390,
-        "block": "79133821",
-        "blockHash": "0x991d1c17fd3de1411eab17961cc2590f0d84c58cd2d5422577b277cdceff9963",
+        "block": "79651044",
+        "blockHash": "0xf457d543b0a86010f43154f705518997cd5a797891b4e3f89e4f561aa6931575",
         "status": "no-html-observed"
       },
       {
         "processor": 391,
-        "block": "79133821",
-        "blockHash": "0x991d1c17fd3de1411eab17961cc2590f0d84c58cd2d5422577b277cdceff9963",
+        "block": "79651044",
+        "blockHash": "0xf457d543b0a86010f43154f705518997cd5a797891b4e3f89e4f561aa6931575",
         "status": "site",
         "container": "0x36d0Dd4febC8c4d7df6963e5AcC2b2105eDcFd49"
       },
       {
         "processor": 392,
-        "block": "79360884",
-        "blockHash": "0x765b087099ae2d4ce9ea0cf3cddedfbf4a1949753b94d3b42ef77766c8a696b3",
+        "block": "79651044",
+        "blockHash": "0xf457d543b0a86010f43154f705518997cd5a797891b4e3f89e4f561aa6931575",
         "status": "not-opened"
       },
       {
         "processor": 393,
-        "block": "79360884",
-        "blockHash": "0x765b087099ae2d4ce9ea0cf3cddedfbf4a1949753b94d3b42ef77766c8a696b3",
+        "block": "79651044",
+        "blockHash": "0xf457d543b0a86010f43154f705518997cd5a797891b4e3f89e4f561aa6931575",
         "status": "not-opened"
       },
       {
         "processor": 394,
-        "block": "79360884",
-        "blockHash": "0x765b087099ae2d4ce9ea0cf3cddedfbf4a1949753b94d3b42ef77766c8a696b3",
+        "block": "79651044",
+        "blockHash": "0xf457d543b0a86010f43154f705518997cd5a797891b4e3f89e4f561aa6931575",
         "status": "not-opened"
       },
       {
         "processor": 395,
-        "block": "79360884",
-        "blockHash": "0x765b087099ae2d4ce9ea0cf3cddedfbf4a1949753b94d3b42ef77766c8a696b3",
+        "block": "79651044",
+        "blockHash": "0xf457d543b0a86010f43154f705518997cd5a797891b4e3f89e4f561aa6931575",
         "status": "not-opened"
       },
       {
@@ -3398,8 +3398,8 @@
     {
       "processor": 387,
       "container": "0x1b07EA43D65FF914D33106325c4aa4CB704Ca7D4",
-      "block": "79133821",
-      "blockHash": "0x991d1c17fd3de1411eab17961cc2590f0d84c58cd2d5422577b277cdceff9963",
+      "block": "79651044",
+      "blockHash": "0xf457d543b0a86010f43154f705518997cd5a797891b4e3f89e4f561aa6931575",
       "path": "index.html",
       "sha256": "0x9fa1f88e0907373f01ac7030c8293965cccd43232e509549a79876fa2692847f",
       "title": "Cargo",
@@ -3408,8 +3408,8 @@
     {
       "processor": 391,
       "container": "0x36d0Dd4febC8c4d7df6963e5AcC2b2105eDcFd49",
-      "block": "79133821",
-      "blockHash": "0x991d1c17fd3de1411eab17961cc2590f0d84c58cd2d5422577b277cdceff9963",
+      "block": "79651044",
+      "blockHash": "0xf457d543b0a86010f43154f705518997cd5a797891b4e3f89e4f561aa6931575",
       "path": "index.html",
       "sha256": "0xf50778b20ecd97bd809fca2bdc636eaabc2dd2d24f433d2b2c850b8efc001056",
       "title": "Lino的奇幻漂流 · Lino的个人直播台",
@@ -3640,7 +3640,7 @@
     "version": 1,
     "chainId": 196,
     "start": "77716819",
-    "next": "78077395",
+    "next": "78082515",
     "candidates": [
       {
         "coordinate": "28.2.2.tape",
@@ -3735,7 +3735,7 @@
         "container": "0xD3EA2fe1a657913438E01A4daB9F55Bb105bd662",
         "eventBlock": "77866082",
         "state": "pending",
-        "lastAttempt": 1798405479951
+        "lastAttempt": 1798420170596
       },
       {
         "coordinate": "43.2.272.tape",
@@ -3814,7 +3814,7 @@
         "container": "0xfa21c72057c2ad70C13483320a96EDB954487141",
         "eventBlock": "77918694",
         "state": "pending",
-        "lastAttempt": 1798405482399
+        "lastAttempt": 1798420173177
       },
       {
         "coordinate": "322.2.265.tape",
@@ -3825,8 +3825,8 @@
         "lastAttempt": 1798234790022
       }
     ],
-    "anchor": "0x60aa03ab526dd0d5fae4bb9df2f3604683e350f51f7d0f8c471dc6e24cf00808"
+    "anchor": "0xf1bec457b499658dc4eb35f3c4d78f68f3b5010cbda0d3b4c11ffb133f1cf40f"
   },
   "recentIssue": "",
-  "target": "79636385"
+  "target": "79651074"
 }
