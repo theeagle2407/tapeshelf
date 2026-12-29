@@ -483,8 +483,8 @@ export default [
   {
     "processor": 502,
     "container": "0x6Bb6A766A5908e7343Baf72259dfaBCD7317b3Ab",
-    "block": "79074417",
-    "blockHash": "0xe91a5e481fe67ec8d8499a26309676d75be94ff6b8cde0e6f0e25973a3f71ee5",
+    "block": "79742115",
+    "blockHash": "0x50cb4a3ea9e7b791140969f19e03cbd4d6d2a4847ebc754b55d7c392b13f41f9",
     "path": "index.html",
     "sha256": "0xecef1af0bb9f506daf2139d50b7aeb1e94c4efdcfb21ec66cee57cc109a3130c",
     "title": "TapeSmart · 智慧存储 / 智慧 WiFi / 智慧算力",
@@ -493,11 +493,11 @@ export default [
   {
     "processor": 506,
     "container": "0x9E42Ae91bd7368554e069fB586387ffFafaF0eC5",
-    "block": "79420328",
-    "blockHash": "0x0cfdd16ae1531594a198b0e9482652e24bf61e3ed5f476adb8f3ef4301da0f86",
+    "block": "79742115",
+    "blockHash": "0x50cb4a3ea9e7b791140969f19e03cbd4d6d2a4847ebc754b55d7c392b13f41f9",
     "path": "index.html",
-    "sha256": "0x86acd93ae7832d06fb4673916e656a78a616437d21048893bd2e56c8f0d30229",
-    "title": "链上量化交易机器人",
+    "sha256": "0xcfe2c57b37e42c77148bfcd4d944af0436171990c1b9be50488bdc6f4a68e3b1",
+    "title": "VIC代币",
     "description": ""
   }
 ];
