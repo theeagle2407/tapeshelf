@@ -1,11 +1,11 @@
 {
   "version": 1,
   "chainId": 196,
-  "publishedAt": "2026-12-29T10:04:37.930Z",
+  "publishedAt": "2026-12-29T18:05:16.535Z",
   "snapshot": {
     "version": 1,
     "chainId": 196,
-    "updatedAt": "2026-12-29T10:03:25.676Z",
+    "updatedAt": "2026-12-29T18:04:12.778Z",
     "processorCount": 514,
     "rows": [
       {
@@ -2258,76 +2258,76 @@
       },
       {
         "processor": 370,
-        "block": "79557300",
-        "blockHash": "0x2164e9ce43b0a08c5cfea406118d1aa41b118eba5ab3329ec85f45ea40527d32",
+        "block": "79798410",
+        "blockHash": "0xec458a348a9742ea612359ebbbef0a768d61eb7dc77724e928f4141777c2379f",
         "status": "not-opened"
       },
       {
         "processor": 371,
-        "block": "79557300",
-        "blockHash": "0x2164e9ce43b0a08c5cfea406118d1aa41b118eba5ab3329ec85f45ea40527d32",
+        "block": "79798410",
+        "blockHash": "0xec458a348a9742ea612359ebbbef0a768d61eb7dc77724e928f4141777c2379f",
         "status": "not-opened"
       },
       {
         "processor": 372,
-        "block": "79557300",
-        "blockHash": "0x2164e9ce43b0a08c5cfea406118d1aa41b118eba5ab3329ec85f45ea40527d32",
+        "block": "79798410",
+        "blockHash": "0xec458a348a9742ea612359ebbbef0a768d61eb7dc77724e928f4141777c2379f",
         "status": "no-html-observed"
       },
       {
         "processor": 373,
-        "block": "79557300",
-        "blockHash": "0x2164e9ce43b0a08c5cfea406118d1aa41b118eba5ab3329ec85f45ea40527d32",
+        "block": "79798410",
+        "blockHash": "0xec458a348a9742ea612359ebbbef0a768d61eb7dc77724e928f4141777c2379f",
         "status": "not-opened"
       },
       {
         "processor": 374,
-        "block": "79557300",
-        "blockHash": "0x2164e9ce43b0a08c5cfea406118d1aa41b118eba5ab3329ec85f45ea40527d32",
+        "block": "79798410",
+        "blockHash": "0xec458a348a9742ea612359ebbbef0a768d61eb7dc77724e928f4141777c2379f",
         "status": "not-opened"
       },
       {
         "processor": 375,
-        "block": "78732937",
-        "blockHash": "0x5be3162bb54bd7f695229bfbb0b99048bdc2fd53820a9910fdc9af035c9b956e",
+        "block": "79798410",
+        "blockHash": "0xec458a348a9742ea612359ebbbef0a768d61eb7dc77724e928f4141777c2379f",
         "status": "no-html-observed"
       },
       {
         "processor": 376,
-        "block": "78732937",
-        "blockHash": "0x5be3162bb54bd7f695229bfbb0b99048bdc2fd53820a9910fdc9af035c9b956e",
+        "block": "79798410",
+        "blockHash": "0xec458a348a9742ea612359ebbbef0a768d61eb7dc77724e928f4141777c2379f",
         "status": "site",
         "container": "0xDE0f79A14bbB209BeF0951CdDc5bE3C2c906Fecd"
       },
       {
         "processor": 377,
-        "block": "78732937",
-        "blockHash": "0x5be3162bb54bd7f695229bfbb0b99048bdc2fd53820a9910fdc9af035c9b956e",
+        "block": "79798410",
+        "blockHash": "0xec458a348a9742ea612359ebbbef0a768d61eb7dc77724e928f4141777c2379f",
         "status": "not-opened"
       },
       {
         "processor": 378,
-        "block": "78732937",
-        "blockHash": "0x5be3162bb54bd7f695229bfbb0b99048bdc2fd53820a9910fdc9af035c9b956e",
+        "block": "79798410",
+        "blockHash": "0xec458a348a9742ea612359ebbbef0a768d61eb7dc77724e928f4141777c2379f",
         "status": "not-opened"
       },
       {
         "processor": 379,
-        "block": "78732937",
-        "blockHash": "0x5be3162bb54bd7f695229bfbb0b99048bdc2fd53820a9910fdc9af035c9b956e",
+        "block": "79798410",
+        "blockHash": "0xec458a348a9742ea612359ebbbef0a768d61eb7dc77724e928f4141777c2379f",
         "status": "not-opened"
       },
       {
         "processor": 380,
-        "block": "78732937",
-        "blockHash": "0x5be3162bb54bd7f695229bfbb0b99048bdc2fd53820a9910fdc9af035c9b956e",
+        "block": "79798410",
+        "blockHash": "0xec458a348a9742ea612359ebbbef0a768d61eb7dc77724e928f4141777c2379f",
         "status": "site",
         "container": "0x7EF190886a48c82BC980e5751d63E5F4369941b8"
       },
       {
         "processor": 381,
-        "block": "78732937",
-        "blockHash": "0x5be3162bb54bd7f695229bfbb0b99048bdc2fd53820a9910fdc9af035c9b956e",
+        "block": "79798410",
+        "blockHash": "0xec458a348a9742ea612359ebbbef0a768d61eb7dc77724e928f4141777c2379f",
         "status": "site",
         "container": "0x0A0528Ee14297AC407D6E9b4e39568111E0a98D9"
       },
@@ -3402,8 +3402,8 @@
     {
       "processor": 380,
       "container": "0x7EF190886a48c82BC980e5751d63E5F4369941b8",
-      "block": "78732937",
-      "blockHash": "0x5be3162bb54bd7f695229bfbb0b99048bdc2fd53820a9910fdc9af035c9b956e",
+      "block": "79798410",
+      "blockHash": "0xec458a348a9742ea612359ebbbef0a768d61eb7dc77724e928f4141777c2379f",
       "path": "index.html",
       "sha256": "0x67f3dcebdc9fdae3cffc0942bd8f8e9555957412bbf1dfa5380aefb01ca57a23",
       "title": "Tapepunk · 免费铸造",
@@ -3412,8 +3412,8 @@
     {
       "processor": 381,
       "container": "0x0A0528Ee14297AC407D6E9b4e39568111E0a98D9",
-      "block": "78732937",
-      "blockHash": "0x5be3162bb54bd7f695229bfbb0b99048bdc2fd53820a9910fdc9af035c9b956e",
+      "block": "79798410",
+      "blockHash": "0xec458a348a9742ea612359ebbbef0a768d61eb7dc77724e928f4141777c2379f",
       "path": "index.html",
       "sha256": "0xe7382665412e8423c0ead57f61b6f49f57b112c0d9444233df8d12c578482444",
       "title": "Tapepunk · 0.01 OKB 铸造",
@@ -3664,7 +3664,7 @@
     "version": 1,
     "chainId": 196,
     "start": "77716819",
-    "next": "78102995",
+    "next": "78108115",
     "candidates": [
       {
         "coordinate": "28.2.2.tape",
@@ -3759,7 +3759,7 @@
         "container": "0xD3EA2fe1a657913438E01A4daB9F55Bb105bd662",
         "eventBlock": "77866082",
         "state": "pending",
-        "lastAttempt": 1798538675552
+        "lastAttempt": 1798567514689
       },
       {
         "coordinate": "43.2.272.tape",
@@ -3838,7 +3838,7 @@
         "container": "0xfa21c72057c2ad70C13483320a96EDB954487141",
         "eventBlock": "77918694",
         "state": "pending",
-        "lastAttempt": 1798538677930
+        "lastAttempt": 1798567516535
       },
       {
         "coordinate": "322.2.265.tape",
@@ -3849,8 +3849,8 @@
         "lastAttempt": 1798234790022
       }
     ],
-    "anchor": "0xaf48fe5b42690d8579eed3bdc14c032f08969d73b8641d6070e0cc335614bf9b"
+    "anchor": "0x321b2d3d947254c0126d875273c07779879e31bf89e57946f1e62388ca9a31bb"
   },
   "recentIssue": "",
-  "target": "79769583"
+  "target": "79798432"
 }
