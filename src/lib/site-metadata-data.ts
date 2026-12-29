@@ -483,8 +483,8 @@ export default [
   {
     "processor": 502,
     "container": "0x6Bb6A766A5908e7343Baf72259dfaBCD7317b3Ab",
-    "block": "79742115",
-    "blockHash": "0x50cb4a3ea9e7b791140969f19e03cbd4d6d2a4847ebc754b55d7c392b13f41f9",
+    "block": "79818666",
+    "blockHash": "0xfeb5149f6b59e27e356aebfa5de2430175911d38c92976f640053285473a7def",
     "path": "index.html",
     "sha256": "0xecef1af0bb9f506daf2139d50b7aeb1e94c4efdcfb21ec66cee57cc109a3130c",
     "title": "TapeSmart · 智慧存储 / 智慧 WiFi / 智慧算力",
@@ -493,11 +493,11 @@ export default [
   {
     "processor": 506,
     "container": "0x9E42Ae91bd7368554e069fB586387ffFafaF0eC5",
-    "block": "79742115",
-    "blockHash": "0x50cb4a3ea9e7b791140969f19e03cbd4d6d2a4847ebc754b55d7c392b13f41f9",
+    "block": "79818666",
+    "blockHash": "0xfeb5149f6b59e27e356aebfa5de2430175911d38c92976f640053285473a7def",
     "path": "index.html",
-    "sha256": "0xcfe2c57b37e42c77148bfcd4d944af0436171990c1b9be50488bdc6f4a68e3b1",
-    "title": "VIC代币",
+    "sha256": "0x6223a1859be1498e20e6c93149fad7d73723e91cdd35b666083bc074d830c874",
+    "title": "VIC",
     "description": ""
   }
 ];
